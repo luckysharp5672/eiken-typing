@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eiken Typing Arcade</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23070318'/><path d='M8 9h16M8 16h11M8 23h16M8 9v14' stroke='%2322e6ff' stroke-width='3'/></svg>" />
+    <script type="module" crossorigin src="./assets/index-CmGC46Hl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DA6deu-J.css">
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"><div class="grid"></div></div>
+
+    <div id="stage">
+      <!-- メニュー -->
+      <section id="menu" class="screen">
+        <div id="subjects" class="subjects" role="radiogroup" aria-label="教材"></div>
+        <h1><span id="titleSubject"></span> TYPING ARCADE</h1>
+        <p id="tagline" class="tagline"></p>
+        <div id="modes" class="modes" role="radiogroup" aria-label="モード"></div>
+        <div id="levels" class="levels" role="radiogroup" aria-label="級"></div>
+        <div class="menu-note"><p id="menuNote"></p><p id="subjectHint"></p></div>
+        <div class="row">
+          <button id="startBtn" class="btn primary">START</button>
+          <button id="settingsBtn" class="btn">設定</button>
+        </div>
+      </section>
+
+      <!-- プレイ -->
+      <section id="play" class="screen" hidden>
+        <header class="hud holo">
+          <div class="hud-cell"><small>COMBO</small><b id="combo">0</b></div>
+          <div class="hud-cell"><small>SCORE</small><b id="score">0</b></div>
+          <div id="modeName" class="mode-name"></div>
+          <div class="hud-cell" id="lifeCell"><small>LIFE</small><b id="life" class="life"></b></div>
+          <div class="hud-cell" id="timeCell"><small>TIME</small><b id="time"></b></div>
+          <div class="hud-cell"><small id="stageName">WORDS</small><b id="count"></b></div>
+        </header>
+
+        <div class="question holo">
+          <p class="meaning"><span id="meaning"></span><span id="pos" class="pos"></span><span id="caseTag" class="case-tag">大文字・小文字を区別</span></p>
+          <p class="example" id="example"></p>
+          <p class="display" id="display"></p>
+          <p class="example-ja" id="exampleJa"></p>
+          <button id="soundBtn" class="sound" aria-label="発音を聞く" tabindex="-1">♪</button>
+        </div>
+
+        <div id="word" class="word" aria-live="off"></div>
+        <div id="callout" class="callout"></div>
+
+        <div class="timer" id="timer">
+          <div class="timer-label"><span id="phaseName"></span><span id="phaseLeft"></span></div>
+          <div class="bar"><i id="timerFill"></i></div>
+        </div>
+
+        <div class="rhythm" id="rhythm">
+          <canvas id="lane" width="1120" height="68"></canvas>
+          <div class="bar gauge"><i id="gaugeFill"></i></div>
+        </div>
+
+        <div id="keyboard" class="keyboard" aria-hidden="true"></div>
+        <footer class="keys">
+          <span><kbd>Tab</kbd>答えを見る</span><span><kbd>Enter</kbd>発音</span><span><kbd>Space</kbd>スキップ</span><span><kbd>Esc</kbd>ポーズ</span>
+        </footer>
+      </section>
+
+      <!-- リザルト -->
+      <section id="result" class="screen" hidden>
+        <h2 id="resultTitle"></h2>
+        <div class="result-body">
+          <div class="holo result-score">
+            <small id="resultMode"></small>
+            <b id="resultScore"></b>
+            <p id="resultBest"></p>
+            <dl id="resultStats"></dl>
+          </div>
+          <div class="holo result-list"><ul id="resultWords"></ul></div>
+        </div>
+        <div class="row">
+          <button id="reviewBtn" class="btn primary"></button>
+          <button id="againBtn" class="btn">もう一度</button>
+          <button id="menuBtn" class="btn">メニュー</button>
+        </div>
+      </section>
+    </div>
+
+    <canvas id="fx" aria-hidden="true"></canvas>
+
+    <dialog id="settings">
+      <form method="dialog">
+        <h3>設定</h3>
+        <label>考える時間 <output id="oCountdown"></output><input id="sCountdown" type="range" min="3" max="30" /></label>
+        <label>出題数 <output id="oCount"></output><input id="sCount" type="range" min="5" max="40" step="5" /></label>
+        <label class="check"><input id="sSound" type="checkbox" />音を出す</label>
+        <label>音量 <output id="oVolume"></output><input id="sVolume" type="range" min="0" max="100" step="5" /></label>
+        <label>打鍵音の大きさ <output id="oKeyVolume"></output><input id="sKeyVolume" type="range" min="0" max="100" step="5" /></label>
+        <label>演出の強さ
+          <select id="sEffect"><option value="low">ひかえめ</option><option value="normal">ふつう</option><option value="high">はげしく</option></select>
+        </label>
+        <label class="check"><input id="sLength" type="checkbox" />文字数の枠を見せる</label>
+        <label class="check"><input id="sFirst" type="checkbox" />頭文字を見せる</label>
+        <div class="row"><button class="btn primary" value="ok">とじる</button><button type="button" id="clearBtn" class="btn danger">学習記録を消す</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="pause">
+      <form method="dialog">
+        <h3>PAUSE</h3>
+        <p>時間は止まっています</p>
+        <div class="row"><button class="btn primary" value="resume" autofocus>つづける</button><button class="btn" value="quit">メニューへもどる</button></div>
+      </form>
+    </dialog>
+
+  </body>
+</html>
