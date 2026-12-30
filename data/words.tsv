@@ -1,0 +1,281 @@
+level	word	pos	meaningJa	exampleEn	exampleJa	flags
+5	apple	名	りんご	I eat an apple every morning.	私は毎朝りんごを食べます。
+5	school	名	学校	We walk to school together.	私たちは一緒に学校へ歩いて行きます。
+5	friend	名	友だち	Ken is my best friend.	ケンは私の親友です。
+5	water	名	水	Can I have some water?	水をもらえますか。
+5	music	名	音楽	She likes music very much.	彼女は音楽が大好きです。
+5	family	名	家族	My family lives in Tokyo.	私の家族は東京に住んでいます。
+5	kitchen	名	台所	My father is in the kitchen.	父は台所にいます。
+5	library	名	図書館	I read books in the library.	私は図書館で本を読みます。
+5	breakfast	名	朝食	What do you have for breakfast?	朝食に何を食べますか。
+5	teacher	名	先生	Our teacher is very kind.	私たちの先生はとても親切です。
+5	window	名	窓	Please open the window.	窓を開けてください。
+5	flower	名	花	This flower is beautiful.	この花はきれいです。
+5	station	名	駅	The station is near my house.	駅は私の家の近くです。
+5	morning	名	朝、午前	I run in the morning.	私は朝に走ります。
+5	animal	名	動物	What animal do you like?	どんな動物が好きですか。
+5	brother	名	兄、弟	My brother plays soccer.	兄はサッカーをします。
+5	birthday	名	誕生日	Today is my birthday.	今日は私の誕生日です。
+5	picture	名	絵、写真	Look at this picture.	この写真を見てください。
+5	swim	動	泳ぐ	I can swim fast.	私は速く泳げます。
+5	write	動	書く	Please write your name here.	ここに名前を書いてください。
+5	speak	動	話す	They speak English at home.	彼らは家で英語を話します。
+5	study	動	勉強する	I study math after dinner.	私は夕食後に数学を勉強します。
+5	listen	動	聞く	I listen to the radio.	私はラジオを聞きます。
+5	open	動	開ける	Open your book, please.	本を開いてください。
+5	sing	動	歌う	Let's sing a song.	歌を歌いましょう。
+5	cook	動	料理する	I cook lunch on weekends.	私は週末に昼食を作ります。
+5	happy	形	幸せな、うれしい	I am happy to see you.	会えてうれしいです。
+5	hungry	形	空腹の	I am hungry now.	今おなかがすいています。
+5	big	形	大きい	That is a big dog.	あれは大きい犬です。
+5	new	形	新しい	This is my new bike.	これは私の新しい自転車です。
+5	cold	形	寒い、冷たい	It is cold today.	今日は寒いです。
+5	yellow	形	黄色の	She has a yellow bag.	彼女は黄色いかばんを持っています。
+5	fast	副	速く	He runs very fast.	彼はとても速く走ります。
+5	usually	副	ふだん、たいてい	I usually get up at six.	私はふだん6時に起きます。
+5	under	前	～の下に	The cat is under the table.	ネコはテーブルの下にいます。
+5	Sunday	名	日曜日	We play tennis on Sunday.	私たちは日曜日にテニスをします。	case
+5	English	名	英語	I like English.	私は英語が好きです。	case
+5	summer	名	夏	It is hot in summer.	夏は暑いです。
+5	hospital	名	病院	My mother works at a hospital.	母は病院で働いています。
+5	notebook	名	ノート	I need a new notebook.	新しいノートが必要です。
+4	weather	名	天気	The weather was nice yesterday.	昨日は天気がよかったです。
+4	vacation	名	休暇	We went to Hawaii on vacation.	私たちは休暇でハワイに行きました。
+4	museum	名	博物館、美術館	The museum opens at ten.	博物館は10時に開きます。
+4	present	名	贈り物	He gave me a present.	彼は私に贈り物をくれました。
+4	dream	名	夢	My dream is to be a singer.	私の夢は歌手になることです。
+4	future	名	未来、将来	I want to be a doctor in the future.	将来は医者になりたいです。
+4	language	名	言語	What language do they speak in Brazil?	ブラジルでは何語を話しますか。
+4	holiday	名	休日、祝日	Tomorrow is a holiday.	明日は祝日です。
+4	question	名	質問	May I ask you a question?	質問してもいいですか。
+4	town	名	町	This town is very old.	この町はとても古いです。
+4	travel	動	旅行する	I want to travel around the world.	世界中を旅行したいです。
+4	forget	動	忘れる	Don't forget your umbrella.	傘を忘れないで。
+4	remember	動	覚えている、思い出す	I remember her name.	私は彼女の名前を覚えています。
+4	arrive	動	到着する	The train will arrive at noon.	電車は正午に到着します。
+4	borrow	動	借りる	Can I borrow your pen?	ペンを借りてもいいですか。
+4	begin	動	始まる、始める	The movie will begin soon.	映画はもうすぐ始まります。
+4	choose	動	選ぶ	Please choose one card.	カードを1枚選んでください。
+4	visit	動	訪れる	We will visit Kyoto next week.	来週京都を訪れます。
+4	enjoy	動	楽しむ	Did you enjoy the party?	パーティーを楽しみましたか。
+4	invite	動	招待する	I will invite him to dinner.	彼を夕食に招待します。
+4	carry	動	運ぶ	Can you carry this box?	この箱を運んでくれますか。
+4	become	動	～になる	He wants to become a pilot.	彼はパイロットになりたがっています。
+4	practice	動	練習する	We practice the piano every day.	私たちは毎日ピアノを練習します。
+4	famous	形	有名な	This is a famous temple.	これは有名な寺です。
+4	difficult	形	難しい	The test was difficult.	テストは難しかったです。
+4	important	形	重要な	Sleep is important for your health.	睡眠は健康に重要です。
+4	different	形	異なる	Our ideas are different.	私たちの考えは異なります。
+4	delicious	形	とてもおいしい	This cake is delicious.	このケーキはとてもおいしいです。
+4	expensive	形	高価な	That watch is too expensive.	あの腕時計は高すぎます。
+4	useful	形	役に立つ	This dictionary is useful.	この辞書は役に立ちます。
+4	popular	形	人気のある	Soccer is popular in Brazil.	サッカーはブラジルで人気があります。
+4	tired	形	疲れた	I was tired after the game.	試合のあと疲れていました。
+4	quickly	副	すばやく	She finished her homework quickly.	彼女は宿題をすばやく終えました。
+4	together	副	一緒に	Let's have lunch together.	一緒に昼食を食べましょう。
+4	already	副	すでに	I have already read this book.	この本はすでに読みました。
+4	between	前	（2つ）の間に	The bank is between the park and the school.	銀行は公園と学校の間にあります。
+4	during	前	～の間に	I slept during the movie.	映画の間に眠ってしまいました。
+4	because	接	～なので	I stayed home because it rained.	雨が降ったので家にいました。
+4	mountain	名	山	We climbed a high mountain.	私たちは高い山に登りました。
+4	newspaper	名	新聞	My father reads the newspaper.	父は新聞を読みます。
+3	experience	名	経験	It was a good experience for me.	それは私にとってよい経験でした。
+3	environment	名	環境	We must protect the environment.	私たちは環境を守らなければなりません。
+3	accident	名	事故	He saw a traffic accident.	彼は交通事故を見ました。
+3	advice	名	助言	Thank you for your advice.	助言をありがとう。
+3	culture	名	文化	I am interested in Japanese culture.	私は日本文化に興味があります。
+3	reason	名	理由	Tell me the reason.	理由を教えてください。
+3	memory	名	記憶、思い出	I have a happy memory of that day.	あの日の楽しい思い出があります。
+3	health	名	健康	Vegetables are good for your health.	野菜は健康によいです。
+3	custom	名	習慣、風習	This is an old custom in Japan.	これは日本の古い風習です。
+3	government	名	政府	The government made a new plan.	政府は新しい計画を立てました。
+3	neighbor	名	隣人	My neighbor has two dogs.	隣人は犬を2匹飼っています。
+3	knowledge	名	知識	She has a lot of knowledge about art.	彼女は美術の知識が豊富です。
+3	village	名	村	He was born in a small village.	彼は小さな村で生まれました。
+3	decide	動	決める	We must decide by Friday.	金曜日までに決めなければなりません。
+3	explain	動	説明する	Can you explain this word?	この単語を説明してくれますか。
+3	protect	動	守る、保護する	We should protect wild animals.	野生動物を保護すべきです。
+3	produce	動	生産する	They produce rice in this area.	この地域では米を生産しています。
+3	receive	動	受け取る	Did you receive my letter?	私の手紙を受け取りましたか。
+3	improve	動	改善する、上達させる	I want to improve my English.	英語を上達させたいです。
+3	continue	動	続ける	They will continue the work tomorrow.	彼らは明日も作業を続けます。
+3	believe	動	信じる	I believe his story.	私は彼の話を信じます。
+3	discover	動	発見する	Scientists may discover a new planet.	科学者は新しい惑星を発見するかもしれません。
+3	increase	動	増える、増やす	The number of visitors will increase.	訪問者の数は増えるでしょう。
+3	follow	動	従う、ついて行く	Please follow the rules.	規則に従ってください。
+3	collect	動	集める	My hobby is to collect stamps.	趣味は切手を集めることです。
+3	prepare	動	準備する	I have to prepare for the test.	テストの準備をしなければなりません。
+3	imagine	動	想像する	Can you imagine life without phones?	電話のない生活を想像できますか。
+3	recycle	動	再利用する	We recycle old paper.	私たちは古紙を再利用します。
+3	necessary	形	必要な	Water is necessary for life.	水は生命に必要です。
+3	dangerous	形	危険な	It is dangerous to swim here.	ここで泳ぐのは危険です。
+3	similar	形	似ている	Your bag is similar to mine.	あなたのかばんは私のと似ています。
+3	foreign	形	外国の	He wants to work in a foreign country.	彼は外国で働きたがっています。
+3	comfortable	形	快適な	This chair is comfortable.	このいすは快適です。
+3	traditional	形	伝統的な	Sushi is a traditional food.	すしは伝統的な食べ物です。
+3	possible	形	可能な	Is it possible to change the date?	日付を変えることは可能ですか。
+3	natural	形	自然の	This town has many natural hot springs.	この町には天然の温泉がたくさんあります。
+3	successful	形	成功した	The concert was successful.	コンサートは成功しました。
+3	suddenly	副	突然	The lights went out suddenly.	突然明かりが消えました。
+3	instead	副	その代わりに	I didn't have tea; I had coffee instead.	紅茶ではなく、代わりにコーヒーを飲みました。
+3	although	接	～だけれども	Although it was cold, he went out.	寒かったけれども、彼は出かけました。
+pre2	opportunity	名	機会	This is a great opportunity to learn.	これは学ぶ絶好の機会です。
+pre2	disease	名	病気	The disease spread quickly.	その病気は急速に広まりました。
+pre2	population	名	人口	The population of the city is growing.	その都市の人口は増えています。
+pre2	technology	名	科学技術	Technology has changed our lives.	科学技術は私たちの生活を変えました。
+pre2	influence	名	影響	Music has a strong influence on him.	音楽は彼に強い影響を与えています。
+pre2	effort	名	努力	She made an effort to win.	彼女は勝つために努力しました。
+pre2	purpose	名	目的	What is the purpose of your visit?	訪問の目的は何ですか。
+pre2	behavior	名	行動、振る舞い	His behavior surprised everyone.	彼の振る舞いは皆を驚かせました。
+pre2	audience	名	聴衆、観客	The audience enjoyed the play.	観客は劇を楽しみました。
+pre2	education	名	教育	Education is important for every child.	教育はすべての子どもに重要です。
+pre2	ancestor	名	祖先	My ancestor came from this island.	私の祖先はこの島の出身です。
+pre2	climate	名	気候	The climate here is mild.	ここの気候は穏やかです。
+pre2	emergency	名	緊急事態	Use this door in an emergency.	緊急時にはこのドアを使ってください。
+pre2	ingredient	名	材料	Flour is the main ingredient of bread.	小麦粉はパンの主な材料です。
+pre2	encourage	動	励ます	My parents encourage me to try new things.	両親は新しいことに挑戦するよう励ましてくれます。
+pre2	compare	動	比較する	Compare the two pictures.	2枚の絵を比較しなさい。
+pre2	provide	動	提供する	The hotel will provide breakfast.	ホテルが朝食を提供します。
+pre2	require	動	必要とする	Plants require sunlight.	植物は日光を必要とします。
+pre2	reduce	動	減らす	We need to reduce waste.	ごみを減らす必要があります。
+pre2	develop	動	開発する、発達させる	They develop new software.	彼らは新しいソフトを開発しています。
+pre2	communicate	動	意思を伝え合う	Dolphins communicate with sounds.	イルカは音で意思を伝え合います。
+pre2	recommend	動	勧める	I recommend this restaurant.	このレストランをお勧めします。
+pre2	complain	動	不平を言う	Customers often complain about the noise.	客はよく騒音に不平を言います。
+pre2	participate	動	参加する	Many students participate in the event.	多くの生徒がその行事に参加します。
+pre2	attract	動	引きつける	The festival will attract many tourists.	その祭りは多くの観光客を引きつけるでしょう。
+pre2	consider	動	よく考える、検討する	Please consider my idea.	私の考えを検討してください。
+pre2	replace	動	取り替える	I need to replace the battery.	電池を取り替える必要があります。
+pre2	survive	動	生き残る	Few plants survive in the desert.	砂漠で生き残る植物はほとんどありません。
+pre2	apologize	動	謝る	You should apologize to her.	彼女に謝るべきです。
+pre2	advantage	名	利点、有利	Being tall is an advantage in basketball.	背が高いことはバスケットボールで有利です。
+pre2	available	形	利用できる、手に入る	The room is available from noon.	その部屋は正午から利用できます。
+pre2	familiar	形	よく知っている	I am familiar with this area.	私はこの地域をよく知っています。
+pre2	responsible	形	責任がある	He is responsible for the project.	彼はその企画に責任があります。
+pre2	convenient	形	便利な	Online shopping is convenient.	ネット通販は便利です。
+pre2	ancient	形	古代の	We saw ancient ruins in Greece.	ギリシャで古代の遺跡を見ました。
+pre2	valuable	形	貴重な	She gave me valuable advice.	彼女は貴重な助言をくれました。
+pre2	efficient	形	効率的な	This engine is very efficient.	このエンジンはとても効率的です。
+pre2	recently	副	最近	I have been busy recently.	最近忙しいです。
+pre2	gradually	副	徐々に	The sky gradually became dark.	空は徐々に暗くなりました。
+pre2	therefore	副	したがって	He was ill; therefore, he stayed home.	彼は病気でした。したがって家にいました。
+2	sustainable	形	持続可能な	We need sustainable energy sources.	持続可能なエネルギー源が必要だ。
+2	consequence	名	結果	You must accept the consequence of your actions.	自分の行動の結果を受け入れなければならない。
+2	investment	名	投資	Education is a good investment.	教育はよい投資だ。
+2	phenomenon	名	現象	A rainbow is a natural phenomenon.	虹は自然現象だ。
+2	evidence	名	証拠	There is no evidence for his claim.	彼の主張には証拠がない。
+2	agriculture	名	農業	Agriculture is the main industry here.	ここでは農業が主要産業だ。
+2	conflict	名	対立、紛争	The conflict lasted for ten years.	その紛争は10年間続いた。
+2	resource	名	資源	Water is a precious resource.	水は貴重な資源だ。
+2	perspective	名	視点、観点	Try to see it from a different perspective.	別の視点から見てみなさい。
+2	obstacle	名	障害	Lack of money is the biggest obstacle.	資金不足が最大の障害だ。
+2	generation	名	世代	The story was passed to the next generation.	その話は次の世代に伝えられた。
+2	infection	名	感染	Washing hands prevents infection.	手洗いは感染を防ぐ。
+2	budget	名	予算	The budget for the project is limited.	その計画の予算は限られている。
+2	reputation	名	評判	The school has a good reputation.	その学校は評判がよい。
+2	contribute	動	貢献する	Everyone can contribute to society.	誰もが社会に貢献できる。
+2	eliminate	動	取り除く	We must eliminate the cause of the error.	誤りの原因を取り除かなければならない。
+2	emphasize	動	強調する	Doctors emphasize the need for exercise.	医師は運動の必要性を強調する。
+2	establish	動	設立する、確立する	They plan to establish a new company.	彼らは新会社を設立する予定だ。
+2	estimate	動	見積もる	Experts estimate the cost at a million dollars.	専門家は費用を100万ドルと見積もる。
+2	interpret	動	解釈する	How do you interpret this poem?	この詩をどう解釈しますか。
+2	maintain	動	維持する	It is hard to maintain this speed.	この速度を維持するのは難しい。
+2	negotiate	動	交渉する	The two countries agreed to negotiate.	両国は交渉することに合意した。
+2	predict	動	予測する	No one can predict the future.	誰も未来を予測できない。
+2	distribute	動	分配する、配る	Volunteers distribute food to the poor.	ボランティアが貧しい人々に食料を配る。
+2	acquire	動	習得する、獲得する	Children acquire language naturally.	子どもは自然に言語を習得する。
+2	restrict	動	制限する	The new law will restrict smoking.	新しい法律は喫煙を制限する。
+2	transform	動	変える、変形させる	The internet continues to transform business.	インターネットは商売を変え続けている。
+2	abandon	動	捨てる、断念する	They had to abandon the plan.	彼らは計画を断念しなければならなかった。
+2	demonstrate	動	実証する、実演する	Let me demonstrate how it works.	どう動くか実演しましょう。
+2	accurate	形	正確な	We need accurate information.	正確な情報が必要だ。
+2	significant	形	重要な、著しい	There was a significant change in the climate.	気候に著しい変化があった。
+2	reluctant	形	気が進まない	He was reluctant to speak in public.	彼は人前で話すのに気が進まなかった。
+2	artificial	形	人工の	This lake is artificial.	この湖は人工だ。
+2	temporary	形	一時的な	This is only a temporary solution.	これは一時的な解決策にすぎない。
+2	potential	形	潜在的な	We talked to a potential customer.	私たちは見込み客と話した。
+2	enormous	形	巨大な	The whale was enormous.	そのクジラは巨大だった。
+2	flexible	形	柔軟な	My working hours are flexible.	私の勤務時間は柔軟だ。
+2	approximately	副	およそ	The trip takes approximately two hours.	移動にはおよそ2時間かかる。
+2	frequently	副	頻繁に	Buses run frequently in this city.	この市ではバスが頻繁に走っている。
+2	nevertheless	副	それにもかかわらず	It was raining; nevertheless, they played.	雨だったが、それにもかかわらず彼らは試合をした。
+pre1	innovative	形	革新的な、画期的な	An innovative approach to solving the problem.	その問題を解決するための画期的なアプローチ。
+pre1	controversy	名	論争	The decision caused a heated controversy.	その決定は激しい論争を引き起こした。
+pre1	incentive	名	動機、報奨	Workers need an incentive to save energy.	働く人には節電の動機が必要だ。
+pre1	legislation	名	法律、立法	New legislation will protect consumers.	新しい法律が消費者を守る。
+pre1	hypothesis	名	仮説	The results support our hypothesis.	結果は私たちの仮説を裏づける。
+pre1	drawback	名	欠点	The only drawback is the price.	唯一の欠点は値段だ。
+pre1	surveillance	名	監視	The building is under constant surveillance.	その建物は常時監視されている。
+pre1	immunity	名	免疫	Vaccines help the body build immunity.	ワクチンは体が免疫をつけるのを助ける。
+pre1	scrutiny	名	綿密な調査	The plan came under close scrutiny.	その計画は綿密な調査を受けた。
+pre1	revenue	名	収入、歳入	Tourism is a major source of revenue.	観光は主要な収入源だ。
+pre1	epidemic	名	（病気の）流行	The epidemic spread across the country.	その流行病は国中に広がった。
+pre1	deficiency	名	不足、欠乏	Iron deficiency can make you tired.	鉄分の不足は疲れの原因になりうる。
+pre1	accumulate	動	蓄積する	Snow began to accumulate on the roof.	雪が屋根に積もり始めた。
+pre1	alleviate	動	緩和する	This medicine will alleviate the pain.	この薬は痛みを和らげる。
+pre1	allocate	動	割り当てる	We must allocate more time to training.	訓練にもっと時間を割り当てねばならない。
+pre1	collaborate	動	協力する	The two teams will collaborate on the design.	2つのチームが設計で協力する。
+pre1	deteriorate	動	悪化する	His health began to deteriorate.	彼の健康は悪化し始めた。
+pre1	enhance	動	高める	Good lighting can enhance a room.	よい照明は部屋の魅力を高める。
+pre1	exploit	動	利用する、搾取する	Some companies exploit their workers.	労働者を搾取する会社もある。
+pre1	implement	動	実行する	The city will implement the plan next year.	市は来年その計画を実行する。
+pre1	undermine	動	徐々に弱める	Rumors can undermine public trust.	うわさは人々の信頼を損ないうる。
+pre1	speculate	動	推測する	Critics speculate about the author's intentions.	批評家は作者の意図を推測する。
+pre1	reinforce	動	強化する	They used steel to reinforce the bridge.	彼らは橋を補強するために鋼を使った。
+pre1	prohibit	動	禁止する	The rules prohibit taking photos.	規則は写真撮影を禁止している。
+pre1	retrieve	動	取り戻す、回収する	He managed to retrieve the lost data.	彼は失われたデータをなんとか取り戻した。
+pre1	suppress	動	抑える、抑圧する	She could not suppress a smile.	彼女は笑みを抑えられなかった。
+pre1	withstand	動	耐える	The tower can withstand strong winds.	その塔は強風に耐えられる。
+pre1	inevitable	形	避けられない	Change is inevitable.	変化は避けられない。
+pre1	ambiguous	形	あいまいな	His answer was ambiguous.	彼の答えはあいまいだった。
+pre1	comprehensive	形	包括的な	The book is a comprehensive guide to birds.	その本は鳥の包括的な案内書だ。
+pre1	conventional	形	従来の、慣習的な	It is cheaper than conventional methods.	それは従来の方法より安い。
+pre1	obsolete	形	時代遅れの	That machine is now obsolete.	その機械は今や時代遅れだ。
+pre1	prominent	形	著名な、目立つ	She is a prominent scientist.	彼女は著名な科学者だ。
+pre1	skeptical	形	懐疑的な	Many people were skeptical of the claim.	多くの人がその主張に懐疑的だった。
+pre1	vulnerable	形	傷つきやすい、脆弱な	Young birds are vulnerable to attack.	ひな鳥は攻撃に弱い。
+pre1	substantial	形	かなりの、相当な	They made a substantial profit.	彼らはかなりの利益を上げた。
+pre1	reckless	形	無謀な	He was fined for reckless driving.	彼は無謀運転で罰金を科された。
+pre1	simultaneously	副	同時に	The two bells rang simultaneously.	2つの鐘が同時に鳴った。
+pre1	deliberately	副	故意に、わざと	He deliberately ignored my question.	彼はわざと私の質問を無視した。
+pre1	subsequently	副	その後	She was subsequently promoted.	彼女はその後昇進した。
+1	aberration	名	逸脱、異常	The low score was just an aberration.	その低い点数は一時的な異常にすぎなかった。
+1	acrimony	名	とげとげしさ、辛辣さ	The meeting ended in acrimony.	会議は険悪な雰囲気で終わった。
+1	conundrum	名	難問	The housing shortage is a difficult conundrum.	住宅不足は難しい問題だ。
+1	dichotomy	名	二分、二項対立	There is a dichotomy between theory and practice.	理論と実践の間には二項対立がある。
+1	impasse	名	行き詰まり	Negotiations have reached an impasse.	交渉は行き詰まった。
+1	propensity	名	傾向、性癖	He has a propensity to exaggerate.	彼には誇張する癖がある。
+1	ramification	名	（予期せぬ）影響、結果	Consider every ramification of the policy.	その政策のあらゆる影響を考えなさい。
+1	repercussion	名	（悪い）影響、余波	One repercussion of the scandal was his resignation.	その不祥事の余波の一つが彼の辞任だった。
+1	complacency	名	自己満足、油断	Success often leads to complacency.	成功はしばしば油断につながる。
+1	anomaly	名	異例、変則	Scientists noticed an anomaly in the data.	科学者はデータに異常があるのに気づいた。
+1	tenacity	名	粘り強さ	Her tenacity finally paid off.	彼女の粘り強さはついに報われた。
+1	exacerbate	動	悪化させる	Stress can exacerbate the condition.	ストレスは症状を悪化させうる。
+1	corroborate	動	裏づける	Two witnesses can corroborate his story.	2人の目撃者が彼の話を裏づけられる。
+1	disseminate	動	（情報を）広める	They disseminate information through social media.	彼らはSNSを通じて情報を広める。
+1	circumvent	動	回避する、くぐり抜ける	They tried to circumvent the regulations.	彼らは規制をくぐり抜けようとした。
+1	ameliorate	動	改善する	The aid will ameliorate living conditions.	その援助は生活環境を改善する。
+1	coerce	動	強要する	You cannot coerce people into agreeing.	人に同意を強要することはできない。
+1	galvanize	動	駆り立てる、奮起させる	The speech will galvanize young voters.	その演説は若い有権者を奮起させるだろう。
+1	relinquish	動	手放す、放棄する	The king refused to relinquish power.	王は権力を手放すことを拒んだ。
+1	scrutinize	動	綿密に調べる	Auditors scrutinize every transaction.	監査人はすべての取引を綿密に調べる。
+1	vindicate	動	正しさを証明する	New evidence may vindicate the defendant.	新証拠が被告の潔白を証明するかもしれない。
+1	placate	動	なだめる	He tried to placate the angry customers.	彼は怒った客をなだめようとした。
+1	curtail	動	削減する、短縮する	We had to curtail our spending.	私たちは支出を削減せざるを得なかった。
+1	perpetuate	動	永続させる	Such stories perpetuate stereotypes.	そのような話は固定観念を長引かせる。
+1	ubiquitous	形	至る所にある	Smartphones are now ubiquitous.	スマートフォンは今や至る所にある。
+1	meticulous	形	細部まで注意深い	She keeps meticulous records.	彼女は非常に細かく記録をつけている。
+1	ephemeral	形	はかない、短命の	Fame can be ephemeral.	名声ははかないものになりうる。
+1	pragmatic	形	実用的な、現実的な	We need a pragmatic solution.	現実的な解決策が必要だ。
+1	tenuous	形	希薄な、根拠の弱い	The link between the two is tenuous.	両者の関連は薄い。
+1	lucrative	形	もうかる	He left a lucrative career in finance.	彼は金融のもうかる仕事を辞めた。
+1	arduous	形	骨の折れる	It was an arduous journey.	それは骨の折れる旅だった。
+1	benevolent	形	慈悲深い	He was known as a benevolent ruler.	彼は慈悲深い統治者として知られていた。
+1	clandestine	形	秘密の	They held a clandestine meeting.	彼らは秘密の会合を開いた。
+1	detrimental	形	有害な	Smoking is detrimental to your health.	喫煙は健康に有害だ。
+1	eloquent	形	雄弁な	She gave an eloquent speech.	彼女は雄弁な演説をした。
+1	frugal	形	質素な、倹約的な	They live a frugal life.	彼らは質素な生活をしている。
+1	impeccable	形	非の打ち所のない	His manners are impeccable.	彼の礼儀作法は非の打ち所がない。
+1	innocuous	形	無害な、悪意のない	It seemed like an innocuous question.	それは悪意のない質問に思えた。
+1	redundant	形	余分な、冗長な	Delete any redundant words.	余分な語を削除しなさい。
+1	inadvertently	副	うっかり、不注意に	I inadvertently deleted the file.	私はうっかりファイルを削除した。

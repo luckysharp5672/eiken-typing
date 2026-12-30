@@ -1,0 +1,202 @@
+[
+  {
+    "id": "el1-H",
+    "word": "H",
+    "pos": "元素",
+    "meaningJa": "水素",
+    "exampleEn": "",
+    "exampleJa": "原子番号1。最も軽い元素",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-He",
+    "word": "He",
+    "pos": "元素",
+    "meaningJa": "ヘリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号2。風船や飛行船に使う貴ガス",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Li",
+    "word": "Li",
+    "pos": "元素",
+    "meaningJa": "リチウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号3。充電池に使うアルカリ金属",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Be",
+    "word": "Be",
+    "pos": "元素",
+    "meaningJa": "ベリリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号4。軽くてかたい金属",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-B",
+    "word": "B",
+    "pos": "元素",
+    "meaningJa": "ホウ素",
+    "exampleEn": "",
+    "exampleJa": "原子番号5。耐熱ガラスの成分",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-C",
+    "word": "C",
+    "pos": "元素",
+    "meaningJa": "炭素",
+    "exampleEn": "",
+    "exampleJa": "原子番号6。ダイヤモンドや黒鉛をつくる",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-N",
+    "word": "N",
+    "pos": "元素",
+    "meaningJa": "窒素",
+    "exampleEn": "",
+    "exampleJa": "原子番号7。空気の約78%を占める",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-O",
+    "word": "O",
+    "pos": "元素",
+    "meaningJa": "酸素",
+    "exampleEn": "",
+    "exampleJa": "原子番号8。空気の約21%を占める",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-F",
+    "word": "F",
+    "pos": "元素",
+    "meaningJa": "フッ素",
+    "exampleEn": "",
+    "exampleJa": "原子番号9。最も軽いハロゲン",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Ne",
+    "word": "Ne",
+    "pos": "元素",
+    "meaningJa": "ネオン",
+    "exampleEn": "",
+    "exampleJa": "原子番号10。赤く光る看板に使う貴ガス",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Na",
+    "word": "Na",
+    "pos": "元素",
+    "meaningJa": "ナトリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号11。炎色反応は黄色",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Mg",
+    "word": "Mg",
+    "pos": "元素",
+    "meaningJa": "マグネシウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号12。白く強い光を出して燃える",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Al",
+    "word": "Al",
+    "pos": "元素",
+    "meaningJa": "アルミニウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号13。1円玉や缶の金属",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Si",
+    "word": "Si",
+    "pos": "元素",
+    "meaningJa": "ケイ素",
+    "exampleEn": "",
+    "exampleJa": "原子番号14。半導体の材料",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-P",
+    "word": "P",
+    "pos": "元素",
+    "meaningJa": "リン",
+    "exampleEn": "",
+    "exampleJa": "原子番号15。マッチ箱の側面に使う",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-S",
+    "word": "S",
+    "pos": "元素",
+    "meaningJa": "硫黄",
+    "exampleEn": "",
+    "exampleJa": "原子番号16。火山でとれる黄色い固体",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Cl",
+    "word": "Cl",
+    "pos": "元素",
+    "meaningJa": "塩素",
+    "exampleEn": "",
+    "exampleJa": "原子番号17。水道水の消毒に使うハロゲン",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Ar",
+    "word": "Ar",
+    "pos": "元素",
+    "meaningJa": "アルゴン",
+    "exampleEn": "",
+    "exampleJa": "原子番号18。空気中に約0.9%ある貴ガス",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-K",
+    "word": "K",
+    "pos": "元素",
+    "meaningJa": "カリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号19。炎色反応は赤紫色",
+    "level": "el1",
+    "caseSensitive": true
+  },
+  {
+    "id": "el1-Ca",
+    "word": "Ca",
+    "pos": "元素",
+    "meaningJa": "カルシウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号20。骨や石灰石の成分",
+    "level": "el1",
+    "caseSensitive": true
+  }
+]

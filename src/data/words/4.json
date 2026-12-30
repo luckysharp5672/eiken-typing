@@ -1,0 +1,362 @@
+[
+  {
+    "id": "4-weather",
+    "word": "weather",
+    "pos": "名",
+    "meaningJa": "天気",
+    "exampleEn": "The weather was nice yesterday.",
+    "exampleJa": "昨日は天気がよかったです。",
+    "level": "4"
+  },
+  {
+    "id": "4-vacation",
+    "word": "vacation",
+    "pos": "名",
+    "meaningJa": "休暇",
+    "exampleEn": "We went to Hawaii on vacation.",
+    "exampleJa": "私たちは休暇でハワイに行きました。",
+    "level": "4"
+  },
+  {
+    "id": "4-museum",
+    "word": "museum",
+    "pos": "名",
+    "meaningJa": "博物館、美術館",
+    "exampleEn": "The museum opens at ten.",
+    "exampleJa": "博物館は10時に開きます。",
+    "level": "4"
+  },
+  {
+    "id": "4-present",
+    "word": "present",
+    "pos": "名",
+    "meaningJa": "贈り物",
+    "exampleEn": "He gave me a present.",
+    "exampleJa": "彼は私に贈り物をくれました。",
+    "level": "4"
+  },
+  {
+    "id": "4-dream",
+    "word": "dream",
+    "pos": "名",
+    "meaningJa": "夢",
+    "exampleEn": "My dream is to be a singer.",
+    "exampleJa": "私の夢は歌手になることです。",
+    "level": "4"
+  },
+  {
+    "id": "4-future",
+    "word": "future",
+    "pos": "名",
+    "meaningJa": "未来、将来",
+    "exampleEn": "I want to be a doctor in the future.",
+    "exampleJa": "将来は医者になりたいです。",
+    "level": "4"
+  },
+  {
+    "id": "4-language",
+    "word": "language",
+    "pos": "名",
+    "meaningJa": "言語",
+    "exampleEn": "What language do they speak in Brazil?",
+    "exampleJa": "ブラジルでは何語を話しますか。",
+    "level": "4"
+  },
+  {
+    "id": "4-holiday",
+    "word": "holiday",
+    "pos": "名",
+    "meaningJa": "休日、祝日",
+    "exampleEn": "Tomorrow is a holiday.",
+    "exampleJa": "明日は祝日です。",
+    "level": "4"
+  },
+  {
+    "id": "4-question",
+    "word": "question",
+    "pos": "名",
+    "meaningJa": "質問",
+    "exampleEn": "May I ask you a question?",
+    "exampleJa": "質問してもいいですか。",
+    "level": "4"
+  },
+  {
+    "id": "4-town",
+    "word": "town",
+    "pos": "名",
+    "meaningJa": "町",
+    "exampleEn": "This town is very old.",
+    "exampleJa": "この町はとても古いです。",
+    "level": "4"
+  },
+  {
+    "id": "4-travel",
+    "word": "travel",
+    "pos": "動",
+    "meaningJa": "旅行する",
+    "exampleEn": "I want to travel around the world.",
+    "exampleJa": "世界中を旅行したいです。",
+    "level": "4"
+  },
+  {
+    "id": "4-forget",
+    "word": "forget",
+    "pos": "動",
+    "meaningJa": "忘れる",
+    "exampleEn": "Don't forget your umbrella.",
+    "exampleJa": "傘を忘れないで。",
+    "level": "4"
+  },
+  {
+    "id": "4-remember",
+    "word": "remember",
+    "pos": "動",
+    "meaningJa": "覚えている、思い出す",
+    "exampleEn": "I remember her name.",
+    "exampleJa": "私は彼女の名前を覚えています。",
+    "level": "4"
+  },
+  {
+    "id": "4-arrive",
+    "word": "arrive",
+    "pos": "動",
+    "meaningJa": "到着する",
+    "exampleEn": "The train will arrive at noon.",
+    "exampleJa": "電車は正午に到着します。",
+    "level": "4"
+  },
+  {
+    "id": "4-borrow",
+    "word": "borrow",
+    "pos": "動",
+    "meaningJa": "借りる",
+    "exampleEn": "Can I borrow your pen?",
+    "exampleJa": "ペンを借りてもいいですか。",
+    "level": "4"
+  },
+  {
+    "id": "4-begin",
+    "word": "begin",
+    "pos": "動",
+    "meaningJa": "始まる、始める",
+    "exampleEn": "The movie will begin soon.",
+    "exampleJa": "映画はもうすぐ始まります。",
+    "level": "4"
+  },
+  {
+    "id": "4-choose",
+    "word": "choose",
+    "pos": "動",
+    "meaningJa": "選ぶ",
+    "exampleEn": "Please choose one card.",
+    "exampleJa": "カードを1枚選んでください。",
+    "level": "4"
+  },
+  {
+    "id": "4-visit",
+    "word": "visit",
+    "pos": "動",
+    "meaningJa": "訪れる",
+    "exampleEn": "We will visit Kyoto next week.",
+    "exampleJa": "来週京都を訪れます。",
+    "level": "4"
+  },
+  {
+    "id": "4-enjoy",
+    "word": "enjoy",
+    "pos": "動",
+    "meaningJa": "楽しむ",
+    "exampleEn": "Did you enjoy the party?",
+    "exampleJa": "パーティーを楽しみましたか。",
+    "level": "4"
+  },
+  {
+    "id": "4-invite",
+    "word": "invite",
+    "pos": "動",
+    "meaningJa": "招待する",
+    "exampleEn": "I will invite him to dinner.",
+    "exampleJa": "彼を夕食に招待します。",
+    "level": "4"
+  },
+  {
+    "id": "4-carry",
+    "word": "carry",
+    "pos": "動",
+    "meaningJa": "運ぶ",
+    "exampleEn": "Can you carry this box?",
+    "exampleJa": "この箱を運んでくれますか。",
+    "level": "4"
+  },
+  {
+    "id": "4-become",
+    "word": "become",
+    "pos": "動",
+    "meaningJa": "～になる",
+    "exampleEn": "He wants to become a pilot.",
+    "exampleJa": "彼はパイロットになりたがっています。",
+    "level": "4"
+  },
+  {
+    "id": "4-practice",
+    "word": "practice",
+    "pos": "動",
+    "meaningJa": "練習する",
+    "exampleEn": "We practice the piano every day.",
+    "exampleJa": "私たちは毎日ピアノを練習します。",
+    "level": "4"
+  },
+  {
+    "id": "4-famous",
+    "word": "famous",
+    "pos": "形",
+    "meaningJa": "有名な",
+    "exampleEn": "This is a famous temple.",
+    "exampleJa": "これは有名な寺です。",
+    "level": "4"
+  },
+  {
+    "id": "4-difficult",
+    "word": "difficult",
+    "pos": "形",
+    "meaningJa": "難しい",
+    "exampleEn": "The test was difficult.",
+    "exampleJa": "テストは難しかったです。",
+    "level": "4"
+  },
+  {
+    "id": "4-important",
+    "word": "important",
+    "pos": "形",
+    "meaningJa": "重要な",
+    "exampleEn": "Sleep is important for your health.",
+    "exampleJa": "睡眠は健康に重要です。",
+    "level": "4"
+  },
+  {
+    "id": "4-different",
+    "word": "different",
+    "pos": "形",
+    "meaningJa": "異なる",
+    "exampleEn": "Our ideas are different.",
+    "exampleJa": "私たちの考えは異なります。",
+    "level": "4"
+  },
+  {
+    "id": "4-delicious",
+    "word": "delicious",
+    "pos": "形",
+    "meaningJa": "とてもおいしい",
+    "exampleEn": "This cake is delicious.",
+    "exampleJa": "このケーキはとてもおいしいです。",
+    "level": "4"
+  },
+  {
+    "id": "4-expensive",
+    "word": "expensive",
+    "pos": "形",
+    "meaningJa": "高価な",
+    "exampleEn": "That watch is too expensive.",
+    "exampleJa": "あの腕時計は高すぎます。",
+    "level": "4"
+  },
+  {
+    "id": "4-useful",
+    "word": "useful",
+    "pos": "形",
+    "meaningJa": "役に立つ",
+    "exampleEn": "This dictionary is useful.",
+    "exampleJa": "この辞書は役に立ちます。",
+    "level": "4"
+  },
+  {
+    "id": "4-popular",
+    "word": "popular",
+    "pos": "形",
+    "meaningJa": "人気のある",
+    "exampleEn": "Soccer is popular in Brazil.",
+    "exampleJa": "サッカーはブラジルで人気があります。",
+    "level": "4"
+  },
+  {
+    "id": "4-tired",
+    "word": "tired",
+    "pos": "形",
+    "meaningJa": "疲れた",
+    "exampleEn": "I was tired after the game.",
+    "exampleJa": "試合のあと疲れていました。",
+    "level": "4"
+  },
+  {
+    "id": "4-quickly",
+    "word": "quickly",
+    "pos": "副",
+    "meaningJa": "すばやく",
+    "exampleEn": "She finished her homework quickly.",
+    "exampleJa": "彼女は宿題をすばやく終えました。",
+    "level": "4"
+  },
+  {
+    "id": "4-together",
+    "word": "together",
+    "pos": "副",
+    "meaningJa": "一緒に",
+    "exampleEn": "Let's have lunch together.",
+    "exampleJa": "一緒に昼食を食べましょう。",
+    "level": "4"
+  },
+  {
+    "id": "4-already",
+    "word": "already",
+    "pos": "副",
+    "meaningJa": "すでに",
+    "exampleEn": "I have already read this book.",
+    "exampleJa": "この本はすでに読みました。",
+    "level": "4"
+  },
+  {
+    "id": "4-between",
+    "word": "between",
+    "pos": "前",
+    "meaningJa": "（2つ）の間に",
+    "exampleEn": "The bank is between the park and the school.",
+    "exampleJa": "銀行は公園と学校の間にあります。",
+    "level": "4"
+  },
+  {
+    "id": "4-during",
+    "word": "during",
+    "pos": "前",
+    "meaningJa": "～の間に",
+    "exampleEn": "I slept during the movie.",
+    "exampleJa": "映画の間に眠ってしまいました。",
+    "level": "4"
+  },
+  {
+    "id": "4-because",
+    "word": "because",
+    "pos": "接",
+    "meaningJa": "～なので",
+    "exampleEn": "I stayed home because it rained.",
+    "exampleJa": "雨が降ったので家にいました。",
+    "level": "4"
+  },
+  {
+    "id": "4-mountain",
+    "word": "mountain",
+    "pos": "名",
+    "meaningJa": "山",
+    "exampleEn": "We climbed a high mountain.",
+    "exampleJa": "私たちは高い山に登りました。",
+    "level": "4"
+  },
+  {
+    "id": "4-newspaper",
+    "word": "newspaper",
+    "pos": "名",
+    "meaningJa": "新聞",
+    "exampleEn": "My father reads the newspaper.",
+    "exampleJa": "父は新聞を読みます。",
+    "level": "4"
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "pre2-opportunity",
+    "word": "opportunity",
+    "pos": "名",
+    "meaningJa": "機会",
+    "exampleEn": "This is a great opportunity to learn.",
+    "exampleJa": "これは学ぶ絶好の機会です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-disease",
+    "word": "disease",
+    "pos": "名",
+    "meaningJa": "病気",
+    "exampleEn": "The disease spread quickly.",
+    "exampleJa": "その病気は急速に広まりました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-population",
+    "word": "population",
+    "pos": "名",
+    "meaningJa": "人口",
+    "exampleEn": "The population of the city is growing.",
+    "exampleJa": "その都市の人口は増えています。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-technology",
+    "word": "technology",
+    "pos": "名",
+    "meaningJa": "科学技術",
+    "exampleEn": "Technology has changed our lives.",
+    "exampleJa": "科学技術は私たちの生活を変えました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-influence",
+    "word": "influence",
+    "pos": "名",
+    "meaningJa": "影響",
+    "exampleEn": "Music has a strong influence on him.",
+    "exampleJa": "音楽は彼に強い影響を与えています。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-effort",
+    "word": "effort",
+    "pos": "名",
+    "meaningJa": "努力",
+    "exampleEn": "She made an effort to win.",
+    "exampleJa": "彼女は勝つために努力しました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-purpose",
+    "word": "purpose",
+    "pos": "名",
+    "meaningJa": "目的",
+    "exampleEn": "What is the purpose of your visit?",
+    "exampleJa": "訪問の目的は何ですか。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-behavior",
+    "word": "behavior",
+    "pos": "名",
+    "meaningJa": "行動、振る舞い",
+    "exampleEn": "His behavior surprised everyone.",
+    "exampleJa": "彼の振る舞いは皆を驚かせました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-audience",
+    "word": "audience",
+    "pos": "名",
+    "meaningJa": "聴衆、観客",
+    "exampleEn": "The audience enjoyed the play.",
+    "exampleJa": "観客は劇を楽しみました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-education",
+    "word": "education",
+    "pos": "名",
+    "meaningJa": "教育",
+    "exampleEn": "Education is important for every child.",
+    "exampleJa": "教育はすべての子どもに重要です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-ancestor",
+    "word": "ancestor",
+    "pos": "名",
+    "meaningJa": "祖先",
+    "exampleEn": "My ancestor came from this island.",
+    "exampleJa": "私の祖先はこの島の出身です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-climate",
+    "word": "climate",
+    "pos": "名",
+    "meaningJa": "気候",
+    "exampleEn": "The climate here is mild.",
+    "exampleJa": "ここの気候は穏やかです。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-emergency",
+    "word": "emergency",
+    "pos": "名",
+    "meaningJa": "緊急事態",
+    "exampleEn": "Use this door in an emergency.",
+    "exampleJa": "緊急時にはこのドアを使ってください。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-ingredient",
+    "word": "ingredient",
+    "pos": "名",
+    "meaningJa": "材料",
+    "exampleEn": "Flour is the main ingredient of bread.",
+    "exampleJa": "小麦粉はパンの主な材料です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-encourage",
+    "word": "encourage",
+    "pos": "動",
+    "meaningJa": "励ます",
+    "exampleEn": "My parents encourage me to try new things.",
+    "exampleJa": "両親は新しいことに挑戦するよう励ましてくれます。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-compare",
+    "word": "compare",
+    "pos": "動",
+    "meaningJa": "比較する",
+    "exampleEn": "Compare the two pictures.",
+    "exampleJa": "2枚の絵を比較しなさい。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-provide",
+    "word": "provide",
+    "pos": "動",
+    "meaningJa": "提供する",
+    "exampleEn": "The hotel will provide breakfast.",
+    "exampleJa": "ホテルが朝食を提供します。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-require",
+    "word": "require",
+    "pos": "動",
+    "meaningJa": "必要とする",
+    "exampleEn": "Plants require sunlight.",
+    "exampleJa": "植物は日光を必要とします。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-reduce",
+    "word": "reduce",
+    "pos": "動",
+    "meaningJa": "減らす",
+    "exampleEn": "We need to reduce waste.",
+    "exampleJa": "ごみを減らす必要があります。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-develop",
+    "word": "develop",
+    "pos": "動",
+    "meaningJa": "開発する、発達させる",
+    "exampleEn": "They develop new software.",
+    "exampleJa": "彼らは新しいソフトを開発しています。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-communicate",
+    "word": "communicate",
+    "pos": "動",
+    "meaningJa": "意思を伝え合う",
+    "exampleEn": "Dolphins communicate with sounds.",
+    "exampleJa": "イルカは音で意思を伝え合います。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-recommend",
+    "word": "recommend",
+    "pos": "動",
+    "meaningJa": "勧める",
+    "exampleEn": "I recommend this restaurant.",
+    "exampleJa": "このレストランをお勧めします。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-complain",
+    "word": "complain",
+    "pos": "動",
+    "meaningJa": "不平を言う",
+    "exampleEn": "Customers often complain about the noise.",
+    "exampleJa": "客はよく騒音に不平を言います。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-participate",
+    "word": "participate",
+    "pos": "動",
+    "meaningJa": "参加する",
+    "exampleEn": "Many students participate in the event.",
+    "exampleJa": "多くの生徒がその行事に参加します。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-attract",
+    "word": "attract",
+    "pos": "動",
+    "meaningJa": "引きつける",
+    "exampleEn": "The festival will attract many tourists.",
+    "exampleJa": "その祭りは多くの観光客を引きつけるでしょう。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-consider",
+    "word": "consider",
+    "pos": "動",
+    "meaningJa": "よく考える、検討する",
+    "exampleEn": "Please consider my idea.",
+    "exampleJa": "私の考えを検討してください。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-replace",
+    "word": "replace",
+    "pos": "動",
+    "meaningJa": "取り替える",
+    "exampleEn": "I need to replace the battery.",
+    "exampleJa": "電池を取り替える必要があります。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-survive",
+    "word": "survive",
+    "pos": "動",
+    "meaningJa": "生き残る",
+    "exampleEn": "Few plants survive in the desert.",
+    "exampleJa": "砂漠で生き残る植物はほとんどありません。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-apologize",
+    "word": "apologize",
+    "pos": "動",
+    "meaningJa": "謝る",
+    "exampleEn": "You should apologize to her.",
+    "exampleJa": "彼女に謝るべきです。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-advantage",
+    "word": "advantage",
+    "pos": "名",
+    "meaningJa": "利点、有利",
+    "exampleEn": "Being tall is an advantage in basketball.",
+    "exampleJa": "背が高いことはバスケットボールで有利です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-available",
+    "word": "available",
+    "pos": "形",
+    "meaningJa": "利用できる、手に入る",
+    "exampleEn": "The room is available from noon.",
+    "exampleJa": "その部屋は正午から利用できます。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-familiar",
+    "word": "familiar",
+    "pos": "形",
+    "meaningJa": "よく知っている",
+    "exampleEn": "I am familiar with this area.",
+    "exampleJa": "私はこの地域をよく知っています。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-responsible",
+    "word": "responsible",
+    "pos": "形",
+    "meaningJa": "責任がある",
+    "exampleEn": "He is responsible for the project.",
+    "exampleJa": "彼はその企画に責任があります。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-convenient",
+    "word": "convenient",
+    "pos": "形",
+    "meaningJa": "便利な",
+    "exampleEn": "Online shopping is convenient.",
+    "exampleJa": "ネット通販は便利です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-ancient",
+    "word": "ancient",
+    "pos": "形",
+    "meaningJa": "古代の",
+    "exampleEn": "We saw ancient ruins in Greece.",
+    "exampleJa": "ギリシャで古代の遺跡を見ました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-valuable",
+    "word": "valuable",
+    "pos": "形",
+    "meaningJa": "貴重な",
+    "exampleEn": "She gave me valuable advice.",
+    "exampleJa": "彼女は貴重な助言をくれました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-efficient",
+    "word": "efficient",
+    "pos": "形",
+    "meaningJa": "効率的な",
+    "exampleEn": "This engine is very efficient.",
+    "exampleJa": "このエンジンはとても効率的です。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-recently",
+    "word": "recently",
+    "pos": "副",
+    "meaningJa": "最近",
+    "exampleEn": "I have been busy recently.",
+    "exampleJa": "最近忙しいです。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-gradually",
+    "word": "gradually",
+    "pos": "副",
+    "meaningJa": "徐々に",
+    "exampleEn": "The sky gradually became dark.",
+    "exampleJa": "空は徐々に暗くなりました。",
+    "level": "pre2"
+  },
+  {
+    "id": "pre2-therefore",
+    "word": "therefore",
+    "pos": "副",
+    "meaningJa": "したがって",
+    "exampleEn": "He was ill; therefore, he stayed home.",
+    "exampleJa": "彼は病気でした。したがって家にいました。",
+    "level": "pre2"
+  }
+]

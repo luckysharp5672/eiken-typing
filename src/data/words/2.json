@@ -1,0 +1,362 @@
+[
+  {
+    "id": "2-sustainable",
+    "word": "sustainable",
+    "pos": "形",
+    "meaningJa": "持続可能な",
+    "exampleEn": "We need sustainable energy sources.",
+    "exampleJa": "持続可能なエネルギー源が必要だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-consequence",
+    "word": "consequence",
+    "pos": "名",
+    "meaningJa": "結果",
+    "exampleEn": "You must accept the consequence of your actions.",
+    "exampleJa": "自分の行動の結果を受け入れなければならない。",
+    "level": "2"
+  },
+  {
+    "id": "2-investment",
+    "word": "investment",
+    "pos": "名",
+    "meaningJa": "投資",
+    "exampleEn": "Education is a good investment.",
+    "exampleJa": "教育はよい投資だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-phenomenon",
+    "word": "phenomenon",
+    "pos": "名",
+    "meaningJa": "現象",
+    "exampleEn": "A rainbow is a natural phenomenon.",
+    "exampleJa": "虹は自然現象だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-evidence",
+    "word": "evidence",
+    "pos": "名",
+    "meaningJa": "証拠",
+    "exampleEn": "There is no evidence for his claim.",
+    "exampleJa": "彼の主張には証拠がない。",
+    "level": "2"
+  },
+  {
+    "id": "2-agriculture",
+    "word": "agriculture",
+    "pos": "名",
+    "meaningJa": "農業",
+    "exampleEn": "Agriculture is the main industry here.",
+    "exampleJa": "ここでは農業が主要産業だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-conflict",
+    "word": "conflict",
+    "pos": "名",
+    "meaningJa": "対立、紛争",
+    "exampleEn": "The conflict lasted for ten years.",
+    "exampleJa": "その紛争は10年間続いた。",
+    "level": "2"
+  },
+  {
+    "id": "2-resource",
+    "word": "resource",
+    "pos": "名",
+    "meaningJa": "資源",
+    "exampleEn": "Water is a precious resource.",
+    "exampleJa": "水は貴重な資源だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-perspective",
+    "word": "perspective",
+    "pos": "名",
+    "meaningJa": "視点、観点",
+    "exampleEn": "Try to see it from a different perspective.",
+    "exampleJa": "別の視点から見てみなさい。",
+    "level": "2"
+  },
+  {
+    "id": "2-obstacle",
+    "word": "obstacle",
+    "pos": "名",
+    "meaningJa": "障害",
+    "exampleEn": "Lack of money is the biggest obstacle.",
+    "exampleJa": "資金不足が最大の障害だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-generation",
+    "word": "generation",
+    "pos": "名",
+    "meaningJa": "世代",
+    "exampleEn": "The story was passed to the next generation.",
+    "exampleJa": "その話は次の世代に伝えられた。",
+    "level": "2"
+  },
+  {
+    "id": "2-infection",
+    "word": "infection",
+    "pos": "名",
+    "meaningJa": "感染",
+    "exampleEn": "Washing hands prevents infection.",
+    "exampleJa": "手洗いは感染を防ぐ。",
+    "level": "2"
+  },
+  {
+    "id": "2-budget",
+    "word": "budget",
+    "pos": "名",
+    "meaningJa": "予算",
+    "exampleEn": "The budget for the project is limited.",
+    "exampleJa": "その計画の予算は限られている。",
+    "level": "2"
+  },
+  {
+    "id": "2-reputation",
+    "word": "reputation",
+    "pos": "名",
+    "meaningJa": "評判",
+    "exampleEn": "The school has a good reputation.",
+    "exampleJa": "その学校は評判がよい。",
+    "level": "2"
+  },
+  {
+    "id": "2-contribute",
+    "word": "contribute",
+    "pos": "動",
+    "meaningJa": "貢献する",
+    "exampleEn": "Everyone can contribute to society.",
+    "exampleJa": "誰もが社会に貢献できる。",
+    "level": "2"
+  },
+  {
+    "id": "2-eliminate",
+    "word": "eliminate",
+    "pos": "動",
+    "meaningJa": "取り除く",
+    "exampleEn": "We must eliminate the cause of the error.",
+    "exampleJa": "誤りの原因を取り除かなければならない。",
+    "level": "2"
+  },
+  {
+    "id": "2-emphasize",
+    "word": "emphasize",
+    "pos": "動",
+    "meaningJa": "強調する",
+    "exampleEn": "Doctors emphasize the need for exercise.",
+    "exampleJa": "医師は運動の必要性を強調する。",
+    "level": "2"
+  },
+  {
+    "id": "2-establish",
+    "word": "establish",
+    "pos": "動",
+    "meaningJa": "設立する、確立する",
+    "exampleEn": "They plan to establish a new company.",
+    "exampleJa": "彼らは新会社を設立する予定だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-estimate",
+    "word": "estimate",
+    "pos": "動",
+    "meaningJa": "見積もる",
+    "exampleEn": "Experts estimate the cost at a million dollars.",
+    "exampleJa": "専門家は費用を100万ドルと見積もる。",
+    "level": "2"
+  },
+  {
+    "id": "2-interpret",
+    "word": "interpret",
+    "pos": "動",
+    "meaningJa": "解釈する",
+    "exampleEn": "How do you interpret this poem?",
+    "exampleJa": "この詩をどう解釈しますか。",
+    "level": "2"
+  },
+  {
+    "id": "2-maintain",
+    "word": "maintain",
+    "pos": "動",
+    "meaningJa": "維持する",
+    "exampleEn": "It is hard to maintain this speed.",
+    "exampleJa": "この速度を維持するのは難しい。",
+    "level": "2"
+  },
+  {
+    "id": "2-negotiate",
+    "word": "negotiate",
+    "pos": "動",
+    "meaningJa": "交渉する",
+    "exampleEn": "The two countries agreed to negotiate.",
+    "exampleJa": "両国は交渉することに合意した。",
+    "level": "2"
+  },
+  {
+    "id": "2-predict",
+    "word": "predict",
+    "pos": "動",
+    "meaningJa": "予測する",
+    "exampleEn": "No one can predict the future.",
+    "exampleJa": "誰も未来を予測できない。",
+    "level": "2"
+  },
+  {
+    "id": "2-distribute",
+    "word": "distribute",
+    "pos": "動",
+    "meaningJa": "分配する、配る",
+    "exampleEn": "Volunteers distribute food to the poor.",
+    "exampleJa": "ボランティアが貧しい人々に食料を配る。",
+    "level": "2"
+  },
+  {
+    "id": "2-acquire",
+    "word": "acquire",
+    "pos": "動",
+    "meaningJa": "習得する、獲得する",
+    "exampleEn": "Children acquire language naturally.",
+    "exampleJa": "子どもは自然に言語を習得する。",
+    "level": "2"
+  },
+  {
+    "id": "2-restrict",
+    "word": "restrict",
+    "pos": "動",
+    "meaningJa": "制限する",
+    "exampleEn": "The new law will restrict smoking.",
+    "exampleJa": "新しい法律は喫煙を制限する。",
+    "level": "2"
+  },
+  {
+    "id": "2-transform",
+    "word": "transform",
+    "pos": "動",
+    "meaningJa": "変える、変形させる",
+    "exampleEn": "The internet continues to transform business.",
+    "exampleJa": "インターネットは商売を変え続けている。",
+    "level": "2"
+  },
+  {
+    "id": "2-abandon",
+    "word": "abandon",
+    "pos": "動",
+    "meaningJa": "捨てる、断念する",
+    "exampleEn": "They had to abandon the plan.",
+    "exampleJa": "彼らは計画を断念しなければならなかった。",
+    "level": "2"
+  },
+  {
+    "id": "2-demonstrate",
+    "word": "demonstrate",
+    "pos": "動",
+    "meaningJa": "実証する、実演する",
+    "exampleEn": "Let me demonstrate how it works.",
+    "exampleJa": "どう動くか実演しましょう。",
+    "level": "2"
+  },
+  {
+    "id": "2-accurate",
+    "word": "accurate",
+    "pos": "形",
+    "meaningJa": "正確な",
+    "exampleEn": "We need accurate information.",
+    "exampleJa": "正確な情報が必要だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-significant",
+    "word": "significant",
+    "pos": "形",
+    "meaningJa": "重要な、著しい",
+    "exampleEn": "There was a significant change in the climate.",
+    "exampleJa": "気候に著しい変化があった。",
+    "level": "2"
+  },
+  {
+    "id": "2-reluctant",
+    "word": "reluctant",
+    "pos": "形",
+    "meaningJa": "気が進まない",
+    "exampleEn": "He was reluctant to speak in public.",
+    "exampleJa": "彼は人前で話すのに気が進まなかった。",
+    "level": "2"
+  },
+  {
+    "id": "2-artificial",
+    "word": "artificial",
+    "pos": "形",
+    "meaningJa": "人工の",
+    "exampleEn": "This lake is artificial.",
+    "exampleJa": "この湖は人工だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-temporary",
+    "word": "temporary",
+    "pos": "形",
+    "meaningJa": "一時的な",
+    "exampleEn": "This is only a temporary solution.",
+    "exampleJa": "これは一時的な解決策にすぎない。",
+    "level": "2"
+  },
+  {
+    "id": "2-potential",
+    "word": "potential",
+    "pos": "形",
+    "meaningJa": "潜在的な",
+    "exampleEn": "We talked to a potential customer.",
+    "exampleJa": "私たちは見込み客と話した。",
+    "level": "2"
+  },
+  {
+    "id": "2-enormous",
+    "word": "enormous",
+    "pos": "形",
+    "meaningJa": "巨大な",
+    "exampleEn": "The whale was enormous.",
+    "exampleJa": "そのクジラは巨大だった。",
+    "level": "2"
+  },
+  {
+    "id": "2-flexible",
+    "word": "flexible",
+    "pos": "形",
+    "meaningJa": "柔軟な",
+    "exampleEn": "My working hours are flexible.",
+    "exampleJa": "私の勤務時間は柔軟だ。",
+    "level": "2"
+  },
+  {
+    "id": "2-approximately",
+    "word": "approximately",
+    "pos": "副",
+    "meaningJa": "およそ",
+    "exampleEn": "The trip takes approximately two hours.",
+    "exampleJa": "移動にはおよそ2時間かかる。",
+    "level": "2"
+  },
+  {
+    "id": "2-frequently",
+    "word": "frequently",
+    "pos": "副",
+    "meaningJa": "頻繁に",
+    "exampleEn": "Buses run frequently in this city.",
+    "exampleJa": "この市ではバスが頻繁に走っている。",
+    "level": "2"
+  },
+  {
+    "id": "2-nevertheless",
+    "word": "nevertheless",
+    "pos": "副",
+    "meaningJa": "それにもかかわらず",
+    "exampleEn": "It was raining; nevertheless, they played.",
+    "exampleJa": "雨だったが、それにもかかわらず彼らは試合をした。",
+    "level": "2"
+  }
+]

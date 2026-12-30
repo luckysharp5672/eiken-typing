@@ -1,0 +1,362 @@
+[
+  {
+    "id": "3-experience",
+    "word": "experience",
+    "pos": "名",
+    "meaningJa": "経験",
+    "exampleEn": "It was a good experience for me.",
+    "exampleJa": "それは私にとってよい経験でした。",
+    "level": "3"
+  },
+  {
+    "id": "3-environment",
+    "word": "environment",
+    "pos": "名",
+    "meaningJa": "環境",
+    "exampleEn": "We must protect the environment.",
+    "exampleJa": "私たちは環境を守らなければなりません。",
+    "level": "3"
+  },
+  {
+    "id": "3-accident",
+    "word": "accident",
+    "pos": "名",
+    "meaningJa": "事故",
+    "exampleEn": "He saw a traffic accident.",
+    "exampleJa": "彼は交通事故を見ました。",
+    "level": "3"
+  },
+  {
+    "id": "3-advice",
+    "word": "advice",
+    "pos": "名",
+    "meaningJa": "助言",
+    "exampleEn": "Thank you for your advice.",
+    "exampleJa": "助言をありがとう。",
+    "level": "3"
+  },
+  {
+    "id": "3-culture",
+    "word": "culture",
+    "pos": "名",
+    "meaningJa": "文化",
+    "exampleEn": "I am interested in Japanese culture.",
+    "exampleJa": "私は日本文化に興味があります。",
+    "level": "3"
+  },
+  {
+    "id": "3-reason",
+    "word": "reason",
+    "pos": "名",
+    "meaningJa": "理由",
+    "exampleEn": "Tell me the reason.",
+    "exampleJa": "理由を教えてください。",
+    "level": "3"
+  },
+  {
+    "id": "3-memory",
+    "word": "memory",
+    "pos": "名",
+    "meaningJa": "記憶、思い出",
+    "exampleEn": "I have a happy memory of that day.",
+    "exampleJa": "あの日の楽しい思い出があります。",
+    "level": "3"
+  },
+  {
+    "id": "3-health",
+    "word": "health",
+    "pos": "名",
+    "meaningJa": "健康",
+    "exampleEn": "Vegetables are good for your health.",
+    "exampleJa": "野菜は健康によいです。",
+    "level": "3"
+  },
+  {
+    "id": "3-custom",
+    "word": "custom",
+    "pos": "名",
+    "meaningJa": "習慣、風習",
+    "exampleEn": "This is an old custom in Japan.",
+    "exampleJa": "これは日本の古い風習です。",
+    "level": "3"
+  },
+  {
+    "id": "3-government",
+    "word": "government",
+    "pos": "名",
+    "meaningJa": "政府",
+    "exampleEn": "The government made a new plan.",
+    "exampleJa": "政府は新しい計画を立てました。",
+    "level": "3"
+  },
+  {
+    "id": "3-neighbor",
+    "word": "neighbor",
+    "pos": "名",
+    "meaningJa": "隣人",
+    "exampleEn": "My neighbor has two dogs.",
+    "exampleJa": "隣人は犬を2匹飼っています。",
+    "level": "3"
+  },
+  {
+    "id": "3-knowledge",
+    "word": "knowledge",
+    "pos": "名",
+    "meaningJa": "知識",
+    "exampleEn": "She has a lot of knowledge about art.",
+    "exampleJa": "彼女は美術の知識が豊富です。",
+    "level": "3"
+  },
+  {
+    "id": "3-village",
+    "word": "village",
+    "pos": "名",
+    "meaningJa": "村",
+    "exampleEn": "He was born in a small village.",
+    "exampleJa": "彼は小さな村で生まれました。",
+    "level": "3"
+  },
+  {
+    "id": "3-decide",
+    "word": "decide",
+    "pos": "動",
+    "meaningJa": "決める",
+    "exampleEn": "We must decide by Friday.",
+    "exampleJa": "金曜日までに決めなければなりません。",
+    "level": "3"
+  },
+  {
+    "id": "3-explain",
+    "word": "explain",
+    "pos": "動",
+    "meaningJa": "説明する",
+    "exampleEn": "Can you explain this word?",
+    "exampleJa": "この単語を説明してくれますか。",
+    "level": "3"
+  },
+  {
+    "id": "3-protect",
+    "word": "protect",
+    "pos": "動",
+    "meaningJa": "守る、保護する",
+    "exampleEn": "We should protect wild animals.",
+    "exampleJa": "野生動物を保護すべきです。",
+    "level": "3"
+  },
+  {
+    "id": "3-produce",
+    "word": "produce",
+    "pos": "動",
+    "meaningJa": "生産する",
+    "exampleEn": "They produce rice in this area.",
+    "exampleJa": "この地域では米を生産しています。",
+    "level": "3"
+  },
+  {
+    "id": "3-receive",
+    "word": "receive",
+    "pos": "動",
+    "meaningJa": "受け取る",
+    "exampleEn": "Did you receive my letter?",
+    "exampleJa": "私の手紙を受け取りましたか。",
+    "level": "3"
+  },
+  {
+    "id": "3-improve",
+    "word": "improve",
+    "pos": "動",
+    "meaningJa": "改善する、上達させる",
+    "exampleEn": "I want to improve my English.",
+    "exampleJa": "英語を上達させたいです。",
+    "level": "3"
+  },
+  {
+    "id": "3-continue",
+    "word": "continue",
+    "pos": "動",
+    "meaningJa": "続ける",
+    "exampleEn": "They will continue the work tomorrow.",
+    "exampleJa": "彼らは明日も作業を続けます。",
+    "level": "3"
+  },
+  {
+    "id": "3-believe",
+    "word": "believe",
+    "pos": "動",
+    "meaningJa": "信じる",
+    "exampleEn": "I believe his story.",
+    "exampleJa": "私は彼の話を信じます。",
+    "level": "3"
+  },
+  {
+    "id": "3-discover",
+    "word": "discover",
+    "pos": "動",
+    "meaningJa": "発見する",
+    "exampleEn": "Scientists may discover a new planet.",
+    "exampleJa": "科学者は新しい惑星を発見するかもしれません。",
+    "level": "3"
+  },
+  {
+    "id": "3-increase",
+    "word": "increase",
+    "pos": "動",
+    "meaningJa": "増える、増やす",
+    "exampleEn": "The number of visitors will increase.",
+    "exampleJa": "訪問者の数は増えるでしょう。",
+    "level": "3"
+  },
+  {
+    "id": "3-follow",
+    "word": "follow",
+    "pos": "動",
+    "meaningJa": "従う、ついて行く",
+    "exampleEn": "Please follow the rules.",
+    "exampleJa": "規則に従ってください。",
+    "level": "3"
+  },
+  {
+    "id": "3-collect",
+    "word": "collect",
+    "pos": "動",
+    "meaningJa": "集める",
+    "exampleEn": "My hobby is to collect stamps.",
+    "exampleJa": "趣味は切手を集めることです。",
+    "level": "3"
+  },
+  {
+    "id": "3-prepare",
+    "word": "prepare",
+    "pos": "動",
+    "meaningJa": "準備する",
+    "exampleEn": "I have to prepare for the test.",
+    "exampleJa": "テストの準備をしなければなりません。",
+    "level": "3"
+  },
+  {
+    "id": "3-imagine",
+    "word": "imagine",
+    "pos": "動",
+    "meaningJa": "想像する",
+    "exampleEn": "Can you imagine life without phones?",
+    "exampleJa": "電話のない生活を想像できますか。",
+    "level": "3"
+  },
+  {
+    "id": "3-recycle",
+    "word": "recycle",
+    "pos": "動",
+    "meaningJa": "再利用する",
+    "exampleEn": "We recycle old paper.",
+    "exampleJa": "私たちは古紙を再利用します。",
+    "level": "3"
+  },
+  {
+    "id": "3-necessary",
+    "word": "necessary",
+    "pos": "形",
+    "meaningJa": "必要な",
+    "exampleEn": "Water is necessary for life.",
+    "exampleJa": "水は生命に必要です。",
+    "level": "3"
+  },
+  {
+    "id": "3-dangerous",
+    "word": "dangerous",
+    "pos": "形",
+    "meaningJa": "危険な",
+    "exampleEn": "It is dangerous to swim here.",
+    "exampleJa": "ここで泳ぐのは危険です。",
+    "level": "3"
+  },
+  {
+    "id": "3-similar",
+    "word": "similar",
+    "pos": "形",
+    "meaningJa": "似ている",
+    "exampleEn": "Your bag is similar to mine.",
+    "exampleJa": "あなたのかばんは私のと似ています。",
+    "level": "3"
+  },
+  {
+    "id": "3-foreign",
+    "word": "foreign",
+    "pos": "形",
+    "meaningJa": "外国の",
+    "exampleEn": "He wants to work in a foreign country.",
+    "exampleJa": "彼は外国で働きたがっています。",
+    "level": "3"
+  },
+  {
+    "id": "3-comfortable",
+    "word": "comfortable",
+    "pos": "形",
+    "meaningJa": "快適な",
+    "exampleEn": "This chair is comfortable.",
+    "exampleJa": "このいすは快適です。",
+    "level": "3"
+  },
+  {
+    "id": "3-traditional",
+    "word": "traditional",
+    "pos": "形",
+    "meaningJa": "伝統的な",
+    "exampleEn": "Sushi is a traditional food.",
+    "exampleJa": "すしは伝統的な食べ物です。",
+    "level": "3"
+  },
+  {
+    "id": "3-possible",
+    "word": "possible",
+    "pos": "形",
+    "meaningJa": "可能な",
+    "exampleEn": "Is it possible to change the date?",
+    "exampleJa": "日付を変えることは可能ですか。",
+    "level": "3"
+  },
+  {
+    "id": "3-natural",
+    "word": "natural",
+    "pos": "形",
+    "meaningJa": "自然の",
+    "exampleEn": "This town has many natural hot springs.",
+    "exampleJa": "この町には天然の温泉がたくさんあります。",
+    "level": "3"
+  },
+  {
+    "id": "3-successful",
+    "word": "successful",
+    "pos": "形",
+    "meaningJa": "成功した",
+    "exampleEn": "The concert was successful.",
+    "exampleJa": "コンサートは成功しました。",
+    "level": "3"
+  },
+  {
+    "id": "3-suddenly",
+    "word": "suddenly",
+    "pos": "副",
+    "meaningJa": "突然",
+    "exampleEn": "The lights went out suddenly.",
+    "exampleJa": "突然明かりが消えました。",
+    "level": "3"
+  },
+  {
+    "id": "3-instead",
+    "word": "instead",
+    "pos": "副",
+    "meaningJa": "その代わりに",
+    "exampleEn": "I didn't have tea; I had coffee instead.",
+    "exampleJa": "紅茶ではなく、代わりにコーヒーを飲みました。",
+    "level": "3"
+  },
+  {
+    "id": "3-although",
+    "word": "although",
+    "pos": "接",
+    "meaningJa": "～だけれども",
+    "exampleEn": "Although it was cold, he went out.",
+    "exampleJa": "寒かったけれども、彼は出かけました。",
+    "level": "3"
+  }
+]

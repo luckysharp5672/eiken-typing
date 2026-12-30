@@ -1,0 +1,364 @@
+[
+  {
+    "id": "5-apple",
+    "word": "apple",
+    "pos": "名",
+    "meaningJa": "りんご",
+    "exampleEn": "I eat an apple every morning.",
+    "exampleJa": "私は毎朝りんごを食べます。",
+    "level": "5"
+  },
+  {
+    "id": "5-school",
+    "word": "school",
+    "pos": "名",
+    "meaningJa": "学校",
+    "exampleEn": "We walk to school together.",
+    "exampleJa": "私たちは一緒に学校へ歩いて行きます。",
+    "level": "5"
+  },
+  {
+    "id": "5-friend",
+    "word": "friend",
+    "pos": "名",
+    "meaningJa": "友だち",
+    "exampleEn": "Ken is my best friend.",
+    "exampleJa": "ケンは私の親友です。",
+    "level": "5"
+  },
+  {
+    "id": "5-water",
+    "word": "water",
+    "pos": "名",
+    "meaningJa": "水",
+    "exampleEn": "Can I have some water?",
+    "exampleJa": "水をもらえますか。",
+    "level": "5"
+  },
+  {
+    "id": "5-music",
+    "word": "music",
+    "pos": "名",
+    "meaningJa": "音楽",
+    "exampleEn": "She likes music very much.",
+    "exampleJa": "彼女は音楽が大好きです。",
+    "level": "5"
+  },
+  {
+    "id": "5-family",
+    "word": "family",
+    "pos": "名",
+    "meaningJa": "家族",
+    "exampleEn": "My family lives in Tokyo.",
+    "exampleJa": "私の家族は東京に住んでいます。",
+    "level": "5"
+  },
+  {
+    "id": "5-kitchen",
+    "word": "kitchen",
+    "pos": "名",
+    "meaningJa": "台所",
+    "exampleEn": "My father is in the kitchen.",
+    "exampleJa": "父は台所にいます。",
+    "level": "5"
+  },
+  {
+    "id": "5-library",
+    "word": "library",
+    "pos": "名",
+    "meaningJa": "図書館",
+    "exampleEn": "I read books in the library.",
+    "exampleJa": "私は図書館で本を読みます。",
+    "level": "5"
+  },
+  {
+    "id": "5-breakfast",
+    "word": "breakfast",
+    "pos": "名",
+    "meaningJa": "朝食",
+    "exampleEn": "What do you have for breakfast?",
+    "exampleJa": "朝食に何を食べますか。",
+    "level": "5"
+  },
+  {
+    "id": "5-teacher",
+    "word": "teacher",
+    "pos": "名",
+    "meaningJa": "先生",
+    "exampleEn": "Our teacher is very kind.",
+    "exampleJa": "私たちの先生はとても親切です。",
+    "level": "5"
+  },
+  {
+    "id": "5-window",
+    "word": "window",
+    "pos": "名",
+    "meaningJa": "窓",
+    "exampleEn": "Please open the window.",
+    "exampleJa": "窓を開けてください。",
+    "level": "5"
+  },
+  {
+    "id": "5-flower",
+    "word": "flower",
+    "pos": "名",
+    "meaningJa": "花",
+    "exampleEn": "This flower is beautiful.",
+    "exampleJa": "この花はきれいです。",
+    "level": "5"
+  },
+  {
+    "id": "5-station",
+    "word": "station",
+    "pos": "名",
+    "meaningJa": "駅",
+    "exampleEn": "The station is near my house.",
+    "exampleJa": "駅は私の家の近くです。",
+    "level": "5"
+  },
+  {
+    "id": "5-morning",
+    "word": "morning",
+    "pos": "名",
+    "meaningJa": "朝、午前",
+    "exampleEn": "I run in the morning.",
+    "exampleJa": "私は朝に走ります。",
+    "level": "5"
+  },
+  {
+    "id": "5-animal",
+    "word": "animal",
+    "pos": "名",
+    "meaningJa": "動物",
+    "exampleEn": "What animal do you like?",
+    "exampleJa": "どんな動物が好きですか。",
+    "level": "5"
+  },
+  {
+    "id": "5-brother",
+    "word": "brother",
+    "pos": "名",
+    "meaningJa": "兄、弟",
+    "exampleEn": "My brother plays soccer.",
+    "exampleJa": "兄はサッカーをします。",
+    "level": "5"
+  },
+  {
+    "id": "5-birthday",
+    "word": "birthday",
+    "pos": "名",
+    "meaningJa": "誕生日",
+    "exampleEn": "Today is my birthday.",
+    "exampleJa": "今日は私の誕生日です。",
+    "level": "5"
+  },
+  {
+    "id": "5-picture",
+    "word": "picture",
+    "pos": "名",
+    "meaningJa": "絵、写真",
+    "exampleEn": "Look at this picture.",
+    "exampleJa": "この写真を見てください。",
+    "level": "5"
+  },
+  {
+    "id": "5-swim",
+    "word": "swim",
+    "pos": "動",
+    "meaningJa": "泳ぐ",
+    "exampleEn": "I can swim fast.",
+    "exampleJa": "私は速く泳げます。",
+    "level": "5"
+  },
+  {
+    "id": "5-write",
+    "word": "write",
+    "pos": "動",
+    "meaningJa": "書く",
+    "exampleEn": "Please write your name here.",
+    "exampleJa": "ここに名前を書いてください。",
+    "level": "5"
+  },
+  {
+    "id": "5-speak",
+    "word": "speak",
+    "pos": "動",
+    "meaningJa": "話す",
+    "exampleEn": "They speak English at home.",
+    "exampleJa": "彼らは家で英語を話します。",
+    "level": "5"
+  },
+  {
+    "id": "5-study",
+    "word": "study",
+    "pos": "動",
+    "meaningJa": "勉強する",
+    "exampleEn": "I study math after dinner.",
+    "exampleJa": "私は夕食後に数学を勉強します。",
+    "level": "5"
+  },
+  {
+    "id": "5-listen",
+    "word": "listen",
+    "pos": "動",
+    "meaningJa": "聞く",
+    "exampleEn": "I listen to the radio.",
+    "exampleJa": "私はラジオを聞きます。",
+    "level": "5"
+  },
+  {
+    "id": "5-open",
+    "word": "open",
+    "pos": "動",
+    "meaningJa": "開ける",
+    "exampleEn": "Open your book, please.",
+    "exampleJa": "本を開いてください。",
+    "level": "5"
+  },
+  {
+    "id": "5-sing",
+    "word": "sing",
+    "pos": "動",
+    "meaningJa": "歌う",
+    "exampleEn": "Let's sing a song.",
+    "exampleJa": "歌を歌いましょう。",
+    "level": "5"
+  },
+  {
+    "id": "5-cook",
+    "word": "cook",
+    "pos": "動",
+    "meaningJa": "料理する",
+    "exampleEn": "I cook lunch on weekends.",
+    "exampleJa": "私は週末に昼食を作ります。",
+    "level": "5"
+  },
+  {
+    "id": "5-happy",
+    "word": "happy",
+    "pos": "形",
+    "meaningJa": "幸せな、うれしい",
+    "exampleEn": "I am happy to see you.",
+    "exampleJa": "会えてうれしいです。",
+    "level": "5"
+  },
+  {
+    "id": "5-hungry",
+    "word": "hungry",
+    "pos": "形",
+    "meaningJa": "空腹の",
+    "exampleEn": "I am hungry now.",
+    "exampleJa": "今おなかがすいています。",
+    "level": "5"
+  },
+  {
+    "id": "5-big",
+    "word": "big",
+    "pos": "形",
+    "meaningJa": "大きい",
+    "exampleEn": "That is a big dog.",
+    "exampleJa": "あれは大きい犬です。",
+    "level": "5"
+  },
+  {
+    "id": "5-new",
+    "word": "new",
+    "pos": "形",
+    "meaningJa": "新しい",
+    "exampleEn": "This is my new bike.",
+    "exampleJa": "これは私の新しい自転車です。",
+    "level": "5"
+  },
+  {
+    "id": "5-cold",
+    "word": "cold",
+    "pos": "形",
+    "meaningJa": "寒い、冷たい",
+    "exampleEn": "It is cold today.",
+    "exampleJa": "今日は寒いです。",
+    "level": "5"
+  },
+  {
+    "id": "5-yellow",
+    "word": "yellow",
+    "pos": "形",
+    "meaningJa": "黄色の",
+    "exampleEn": "She has a yellow bag.",
+    "exampleJa": "彼女は黄色いかばんを持っています。",
+    "level": "5"
+  },
+  {
+    "id": "5-fast",
+    "word": "fast",
+    "pos": "副",
+    "meaningJa": "速く",
+    "exampleEn": "He runs very fast.",
+    "exampleJa": "彼はとても速く走ります。",
+    "level": "5"
+  },
+  {
+    "id": "5-usually",
+    "word": "usually",
+    "pos": "副",
+    "meaningJa": "ふだん、たいてい",
+    "exampleEn": "I usually get up at six.",
+    "exampleJa": "私はふだん6時に起きます。",
+    "level": "5"
+  },
+  {
+    "id": "5-under",
+    "word": "under",
+    "pos": "前",
+    "meaningJa": "～の下に",
+    "exampleEn": "The cat is under the table.",
+    "exampleJa": "ネコはテーブルの下にいます。",
+    "level": "5"
+  },
+  {
+    "id": "5-sunday",
+    "word": "Sunday",
+    "pos": "名",
+    "meaningJa": "日曜日",
+    "exampleEn": "We play tennis on Sunday.",
+    "exampleJa": "私たちは日曜日にテニスをします。",
+    "level": "5",
+    "caseSensitive": true
+  },
+  {
+    "id": "5-english",
+    "word": "English",
+    "pos": "名",
+    "meaningJa": "英語",
+    "exampleEn": "I like English.",
+    "exampleJa": "私は英語が好きです。",
+    "level": "5",
+    "caseSensitive": true
+  },
+  {
+    "id": "5-summer",
+    "word": "summer",
+    "pos": "名",
+    "meaningJa": "夏",
+    "exampleEn": "It is hot in summer.",
+    "exampleJa": "夏は暑いです。",
+    "level": "5"
+  },
+  {
+    "id": "5-hospital",
+    "word": "hospital",
+    "pos": "名",
+    "meaningJa": "病院",
+    "exampleEn": "My mother works at a hospital.",
+    "exampleJa": "母は病院で働いています。",
+    "level": "5"
+  },
+  {
+    "id": "5-notebook",
+    "word": "notebook",
+    "pos": "名",
+    "meaningJa": "ノート",
+    "exampleEn": "I need a new notebook.",
+    "exampleJa": "新しいノートが必要です。",
+    "level": "5"
+  }
+]

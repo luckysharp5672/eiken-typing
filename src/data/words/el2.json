@@ -1,0 +1,422 @@
+[
+  {
+    "id": "el2-Sc",
+    "word": "Sc",
+    "pos": "元素",
+    "meaningJa": "スカンジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号21。軽い合金に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ti",
+    "word": "Ti",
+    "pos": "元素",
+    "meaningJa": "チタン",
+    "exampleEn": "",
+    "exampleJa": "原子番号22。軽くてさびにくい金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-V",
+    "word": "V",
+    "pos": "元素",
+    "meaningJa": "バナジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号23。鋼を強くするために加える",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Cr",
+    "word": "Cr",
+    "pos": "元素",
+    "meaningJa": "クロム",
+    "exampleEn": "",
+    "exampleJa": "原子番号24。めっきやステンレス鋼に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Mn",
+    "word": "Mn",
+    "pos": "元素",
+    "meaningJa": "マンガン",
+    "exampleEn": "",
+    "exampleJa": "原子番号25。乾電池に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Fe",
+    "word": "Fe",
+    "pos": "元素",
+    "meaningJa": "鉄",
+    "exampleEn": "",
+    "exampleJa": "原子番号26。最も多く使われる金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Co",
+    "word": "Co",
+    "pos": "元素",
+    "meaningJa": "コバルト",
+    "exampleEn": "",
+    "exampleJa": "原子番号27。青い顔料や磁石に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ni",
+    "word": "Ni",
+    "pos": "元素",
+    "meaningJa": "ニッケル",
+    "exampleEn": "",
+    "exampleJa": "原子番号28。50円玉や100円玉の成分",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Cu",
+    "word": "Cu",
+    "pos": "元素",
+    "meaningJa": "銅",
+    "exampleEn": "",
+    "exampleJa": "原子番号29。10円玉の主成分で電気をよく通す",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Zn",
+    "word": "Zn",
+    "pos": "元素",
+    "meaningJa": "亜鉛",
+    "exampleEn": "",
+    "exampleJa": "原子番号30。トタンや黄銅に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ga",
+    "word": "Ga",
+    "pos": "元素",
+    "meaningJa": "ガリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号31。手のひらの熱でとける金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ge",
+    "word": "Ge",
+    "pos": "元素",
+    "meaningJa": "ゲルマニウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号32。初期のトランジスタに使われた",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-As",
+    "word": "As",
+    "pos": "元素",
+    "meaningJa": "ヒ素",
+    "exampleEn": "",
+    "exampleJa": "原子番号33。毒性で知られる",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Se",
+    "word": "Se",
+    "pos": "元素",
+    "meaningJa": "セレン",
+    "exampleEn": "",
+    "exampleJa": "原子番号34。光が当たると電気を通しやすくなる",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Br",
+    "word": "Br",
+    "pos": "元素",
+    "meaningJa": "臭素",
+    "exampleEn": "",
+    "exampleJa": "原子番号35。常温で赤褐色の液体",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Kr",
+    "word": "Kr",
+    "pos": "元素",
+    "meaningJa": "クリプトン",
+    "exampleEn": "",
+    "exampleJa": "原子番号36。電球に入れる貴ガス",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Rb",
+    "word": "Rb",
+    "pos": "元素",
+    "meaningJa": "ルビジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号37。原子時計に使うアルカリ金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Sr",
+    "word": "Sr",
+    "pos": "元素",
+    "meaningJa": "ストロンチウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号38。花火の赤色のもと",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Zr",
+    "word": "Zr",
+    "pos": "元素",
+    "meaningJa": "ジルコニウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号40。白いセラミックの包丁の成分",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Mo",
+    "word": "Mo",
+    "pos": "元素",
+    "meaningJa": "モリブデン",
+    "exampleEn": "",
+    "exampleJa": "原子番号42。鋼を強くするために加える",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Pd",
+    "word": "Pd",
+    "pos": "元素",
+    "meaningJa": "パラジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号46。排ガスの触媒や歯科材料に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ag",
+    "word": "Ag",
+    "pos": "元素",
+    "meaningJa": "銀",
+    "exampleEn": "",
+    "exampleJa": "原子番号47。電気を最もよく通す金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Cd",
+    "word": "Cd",
+    "pos": "元素",
+    "meaningJa": "カドミウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号48。イタイイタイ病の原因物質",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-In",
+    "word": "In",
+    "pos": "元素",
+    "meaningJa": "インジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号49。液晶画面の透明な電極に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Sn",
+    "word": "Sn",
+    "pos": "元素",
+    "meaningJa": "スズ",
+    "exampleEn": "",
+    "exampleJa": "原子番号50。ブリキやはんだに使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Sb",
+    "word": "Sb",
+    "pos": "元素",
+    "meaningJa": "アンチモン",
+    "exampleEn": "",
+    "exampleJa": "原子番号51。燃えにくくする薬剤に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Te",
+    "word": "Te",
+    "pos": "元素",
+    "meaningJa": "テルル",
+    "exampleEn": "",
+    "exampleJa": "原子番号52。書き換えできるDVDの記録膜に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-I",
+    "word": "I",
+    "pos": "元素",
+    "meaningJa": "ヨウ素",
+    "exampleEn": "",
+    "exampleJa": "原子番号53。デンプンを青紫色にする",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Xe",
+    "word": "Xe",
+    "pos": "元素",
+    "meaningJa": "キセノン",
+    "exampleEn": "",
+    "exampleJa": "原子番号54。自動車のランプに使う貴ガス",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Cs",
+    "word": "Cs",
+    "pos": "元素",
+    "meaningJa": "セシウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号55。1秒の定義に使われる",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ba",
+    "word": "Ba",
+    "pos": "元素",
+    "meaningJa": "バリウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号56。炎色反応は黄緑色",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Nd",
+    "word": "Nd",
+    "pos": "元素",
+    "meaningJa": "ネオジム",
+    "exampleEn": "",
+    "exampleJa": "原子番号60。強力な永久磁石に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-W",
+    "word": "W",
+    "pos": "元素",
+    "meaningJa": "タングステン",
+    "exampleEn": "",
+    "exampleJa": "原子番号74。融点が最も高い金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Pt",
+    "word": "Pt",
+    "pos": "元素",
+    "meaningJa": "白金",
+    "exampleEn": "",
+    "exampleJa": "原子番号78。触媒や装飾品に使う",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Au",
+    "word": "Au",
+    "pos": "元素",
+    "meaningJa": "金",
+    "exampleEn": "",
+    "exampleJa": "原子番号79。さびない黄色の金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Hg",
+    "word": "Hg",
+    "pos": "元素",
+    "meaningJa": "水銀",
+    "exampleEn": "",
+    "exampleJa": "原子番号80。常温で液体の金属",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Pb",
+    "word": "Pb",
+    "pos": "元素",
+    "meaningJa": "鉛",
+    "exampleEn": "",
+    "exampleJa": "原子番号82。重くてやわらかく放射線をさえぎる",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Bi",
+    "word": "Bi",
+    "pos": "元素",
+    "meaningJa": "ビスマス",
+    "exampleEn": "",
+    "exampleJa": "原子番号83。虹色の結晶で知られる",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Rn",
+    "word": "Rn",
+    "pos": "元素",
+    "meaningJa": "ラドン",
+    "exampleEn": "",
+    "exampleJa": "原子番号86。放射性の貴ガス",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Ra",
+    "word": "Ra",
+    "pos": "元素",
+    "meaningJa": "ラジウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号88。キュリー夫妻が発見した",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-U",
+    "word": "U",
+    "pos": "元素",
+    "meaningJa": "ウラン",
+    "exampleEn": "",
+    "exampleJa": "原子番号92。原子力発電の燃料",
+    "level": "el2",
+    "caseSensitive": true
+  },
+  {
+    "id": "el2-Pu",
+    "word": "Pu",
+    "pos": "元素",
+    "meaningJa": "プルトニウム",
+    "exampleEn": "",
+    "exampleJa": "原子番号94。原子炉の中でできる",
+    "level": "el2",
+    "caseSensitive": true
+  }
+]

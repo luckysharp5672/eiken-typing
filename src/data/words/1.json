@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1-aberration",
+    "word": "aberration",
+    "pos": "名",
+    "meaningJa": "逸脱、異常",
+    "exampleEn": "The low score was just an aberration.",
+    "exampleJa": "その低い点数は一時的な異常にすぎなかった。",
+    "level": "1"
+  },
+  {
+    "id": "1-acrimony",
+    "word": "acrimony",
+    "pos": "名",
+    "meaningJa": "とげとげしさ、辛辣さ",
+    "exampleEn": "The meeting ended in acrimony.",
+    "exampleJa": "会議は険悪な雰囲気で終わった。",
+    "level": "1"
+  },
+  {
+    "id": "1-conundrum",
+    "word": "conundrum",
+    "pos": "名",
+    "meaningJa": "難問",
+    "exampleEn": "The housing shortage is a difficult conundrum.",
+    "exampleJa": "住宅不足は難しい問題だ。",
+    "level": "1"
+  },
+  {
+    "id": "1-dichotomy",
+    "word": "dichotomy",
+    "pos": "名",
+    "meaningJa": "二分、二項対立",
+    "exampleEn": "There is a dichotomy between theory and practice.",
+    "exampleJa": "理論と実践の間には二項対立がある。",
+    "level": "1"
+  },
+  {
+    "id": "1-impasse",
+    "word": "impasse",
+    "pos": "名",
+    "meaningJa": "行き詰まり",
+    "exampleEn": "Negotiations have reached an impasse.",
+    "exampleJa": "交渉は行き詰まった。",
+    "level": "1"
+  },
+  {
+    "id": "1-propensity",
+    "word": "propensity",
+    "pos": "名",
+    "meaningJa": "傾向、性癖",
+    "exampleEn": "He has a propensity to exaggerate.",
+    "exampleJa": "彼には誇張する癖がある。",
+    "level": "1"
+  },
+  {
+    "id": "1-ramification",
+    "word": "ramification",
+    "pos": "名",
+    "meaningJa": "（予期せぬ）影響、結果",
+    "exampleEn": "Consider every ramification of the policy.",
+    "exampleJa": "その政策のあらゆる影響を考えなさい。",
+    "level": "1"
+  },
+  {
+    "id": "1-repercussion",
+    "word": "repercussion",
+    "pos": "名",
+    "meaningJa": "（悪い）影響、余波",
+    "exampleEn": "One repercussion of the scandal was his resignation.",
+    "exampleJa": "その不祥事の余波の一つが彼の辞任だった。",
+    "level": "1"
+  },
+  {
+    "id": "1-complacency",
+    "word": "complacency",
+    "pos": "名",
+    "meaningJa": "自己満足、油断",
+    "exampleEn": "Success often leads to complacency.",
+    "exampleJa": "成功はしばしば油断につながる。",
+    "level": "1"
+  },
+  {
+    "id": "1-anomaly",
+    "word": "anomaly",
+    "pos": "名",
+    "meaningJa": "異例、変則",
+    "exampleEn": "Scientists noticed an anomaly in the data.",
+    "exampleJa": "科学者はデータに異常があるのに気づいた。",
+    "level": "1"
+  },
+  {
+    "id": "1-tenacity",
+    "word": "tenacity",
+    "pos": "名",
+    "meaningJa": "粘り強さ",
+    "exampleEn": "Her tenacity finally paid off.",
+    "exampleJa": "彼女の粘り強さはついに報われた。",
+    "level": "1"
+  },
+  {
+    "id": "1-exacerbate",
+    "word": "exacerbate",
+    "pos": "動",
+    "meaningJa": "悪化させる",
+    "exampleEn": "Stress can exacerbate the condition.",
+    "exampleJa": "ストレスは症状を悪化させうる。",
+    "level": "1"
+  },
+  {
+    "id": "1-corroborate",
+    "word": "corroborate",
+    "pos": "動",
+    "meaningJa": "裏づける",
+    "exampleEn": "Two witnesses can corroborate his story.",
+    "exampleJa": "2人の目撃者が彼の話を裏づけられる。",
+    "level": "1"
+  },
+  {
+    "id": "1-disseminate",
+    "word": "disseminate",
+    "pos": "動",
+    "meaningJa": "（情報を）広める",
+    "exampleEn": "They disseminate information through social media.",
+    "exampleJa": "彼らはSNSを通じて情報を広める。",
+    "level": "1"
+  },
+  {
+    "id": "1-circumvent",
+    "word": "circumvent",
+    "pos": "動",
+    "meaningJa": "回避する、くぐり抜ける",
+    "exampleEn": "They tried to circumvent the regulations.",
+    "exampleJa": "彼らは規制をくぐり抜けようとした。",
+    "level": "1"
+  },
+  {
+    "id": "1-ameliorate",
+    "word": "ameliorate",
+    "pos": "動",
+    "meaningJa": "改善する",
+    "exampleEn": "The aid will ameliorate living conditions.",
+    "exampleJa": "その援助は生活環境を改善する。",
+    "level": "1"
+  },
+  {
+    "id": "1-coerce",
+    "word": "coerce",
+    "pos": "動",
+    "meaningJa": "強要する",
+    "exampleEn": "You cannot coerce people into agreeing.",
+    "exampleJa": "人に同意を強要することはできない。",
+    "level": "1"
+  },
+  {
+    "id": "1-galvanize",
+    "word": "galvanize",
+    "pos": "動",
+    "meaningJa": "駆り立てる、奮起させる",
+    "exampleEn": "The speech will galvanize young voters.",
+    "exampleJa": "その演説は若い有権者を奮起させるだろう。",
+    "level": "1"
+  },
+  {
+    "id": "1-relinquish",
+    "word": "relinquish",
+    "pos": "動",
+    "meaningJa": "手放す、放棄する",
+    "exampleEn": "The king refused to relinquish power.",
+    "exampleJa": "王は権力を手放すことを拒んだ。",
+    "level": "1"
+  },
+  {
+    "id": "1-scrutinize",
+    "word": "scrutinize",
+    "pos": "動",
+    "meaningJa": "綿密に調べる",
+    "exampleEn": "Auditors scrutinize every transaction.",
+    "exampleJa": "監査人はすべての取引を綿密に調べる。",
+    "level": "1"
+  },
+  {
+    "id": "1-vindicate",
+    "word": "vindicate",
+    "pos": "動",
+    "meaningJa": "正しさを証明する",
+    "exampleEn": "New evidence may vindicate the defendant.",
+    "exampleJa": "新証拠が被告の潔白を証明するかもしれない。",
+    "level": "1"
+  },
+  {
+    "id": "1-placate",
+    "word": "placate",
+    "pos": "動",
+    "meaningJa": "なだめる",
+    "exampleEn": "He tried to placate the angry customers.",
+    "exampleJa": "彼は怒った客をなだめようとした。",
+    "level": "1"
+  },
+  {
+    "id": "1-curtail",
+    "word": "curtail",
+    "pos": "動",
+    "meaningJa": "削減する、短縮する",
+    "exampleEn": "We had to curtail our spending.",
+    "exampleJa": "私たちは支出を削減せざるを得なかった。",
+    "level": "1"
+  },
+  {
+    "id": "1-perpetuate",
+    "word": "perpetuate",
+    "pos": "動",
+    "meaningJa": "永続させる",
+    "exampleEn": "Such stories perpetuate stereotypes.",
+    "exampleJa": "そのような話は固定観念を長引かせる。",
+    "level": "1"
+  },
+  {
+    "id": "1-ubiquitous",
+    "word": "ubiquitous",
+    "pos": "形",
+    "meaningJa": "至る所にある",
+    "exampleEn": "Smartphones are now ubiquitous.",
+    "exampleJa": "スマートフォンは今や至る所にある。",
+    "level": "1"
+  },
+  {
+    "id": "1-meticulous",
+    "word": "meticulous",
+    "pos": "形",
+    "meaningJa": "細部まで注意深い",
+    "exampleEn": "She keeps meticulous records.",
+    "exampleJa": "彼女は非常に細かく記録をつけている。",
+    "level": "1"
+  },
+  {
+    "id": "1-ephemeral",
+    "word": "ephemeral",
+    "pos": "形",
+    "meaningJa": "はかない、短命の",
+    "exampleEn": "Fame can be ephemeral.",
+    "exampleJa": "名声ははかないものになりうる。",
+    "level": "1"
+  },
+  {
+    "id": "1-pragmatic",
+    "word": "pragmatic",
+    "pos": "形",
+    "meaningJa": "実用的な、現実的な",
+    "exampleEn": "We need a pragmatic solution.",
+    "exampleJa": "現実的な解決策が必要だ。",
+    "level": "1"
+  },
+  {
+    "id": "1-tenuous",
+    "word": "tenuous",
+    "pos": "形",
+    "meaningJa": "希薄な、根拠の弱い",
+    "exampleEn": "The link between the two is tenuous.",
+    "exampleJa": "両者の関連は薄い。",
+    "level": "1"
+  },
+  {
+    "id": "1-lucrative",
+    "word": "lucrative",
+    "pos": "形",
+    "meaningJa": "もうかる",
+    "exampleEn": "He left a lucrative career in finance.",
+    "exampleJa": "彼は金融のもうかる仕事を辞めた。",
+    "level": "1"
+  },
+  {
+    "id": "1-arduous",
+    "word": "arduous",
+    "pos": "形",
+    "meaningJa": "骨の折れる",
+    "exampleEn": "It was an arduous journey.",
+    "exampleJa": "それは骨の折れる旅だった。",
+    "level": "1"
+  },
+  {
+    "id": "1-benevolent",
+    "word": "benevolent",
+    "pos": "形",
+    "meaningJa": "慈悲深い",
+    "exampleEn": "He was known as a benevolent ruler.",
+    "exampleJa": "彼は慈悲深い統治者として知られていた。",
+    "level": "1"
+  },
+  {
+    "id": "1-clandestine",
+    "word": "clandestine",
+    "pos": "形",
+    "meaningJa": "秘密の",
+    "exampleEn": "They held a clandestine meeting.",
+    "exampleJa": "彼らは秘密の会合を開いた。",
+    "level": "1"
+  },
+  {
+    "id": "1-detrimental",
+    "word": "detrimental",
+    "pos": "形",
+    "meaningJa": "有害な",
+    "exampleEn": "Smoking is detrimental to your health.",
+    "exampleJa": "喫煙は健康に有害だ。",
+    "level": "1"
+  },
+  {
+    "id": "1-eloquent",
+    "word": "eloquent",
+    "pos": "形",
+    "meaningJa": "雄弁な",
+    "exampleEn": "She gave an eloquent speech.",
+    "exampleJa": "彼女は雄弁な演説をした。",
+    "level": "1"
+  },
+  {
+    "id": "1-frugal",
+    "word": "frugal",
+    "pos": "形",
+    "meaningJa": "質素な、倹約的な",
+    "exampleEn": "They live a frugal life.",
+    "exampleJa": "彼らは質素な生活をしている。",
+    "level": "1"
+  },
+  {
+    "id": "1-impeccable",
+    "word": "impeccable",
+    "pos": "形",
+    "meaningJa": "非の打ち所のない",
+    "exampleEn": "His manners are impeccable.",
+    "exampleJa": "彼の礼儀作法は非の打ち所がない。",
+    "level": "1"
+  },
+  {
+    "id": "1-innocuous",
+    "word": "innocuous",
+    "pos": "形",
+    "meaningJa": "無害な、悪意のない",
+    "exampleEn": "It seemed like an innocuous question.",
+    "exampleJa": "それは悪意のない質問に思えた。",
+    "level": "1"
+  },
+  {
+    "id": "1-redundant",
+    "word": "redundant",
+    "pos": "形",
+    "meaningJa": "余分な、冗長な",
+    "exampleEn": "Delete any redundant words.",
+    "exampleJa": "余分な語を削除しなさい。",
+    "level": "1"
+  },
+  {
+    "id": "1-inadvertently",
+    "word": "inadvertently",
+    "pos": "副",
+    "meaningJa": "うっかり、不注意に",
+    "exampleEn": "I inadvertently deleted the file.",
+    "exampleJa": "私はうっかりファイルを削除した。",
+    "level": "1"
+  }
+]

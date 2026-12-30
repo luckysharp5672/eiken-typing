@@ -1,0 +1,362 @@
+[
+  {
+    "id": "pre1-innovative",
+    "word": "innovative",
+    "pos": "形",
+    "meaningJa": "革新的な、画期的な",
+    "exampleEn": "An innovative approach to solving the problem.",
+    "exampleJa": "その問題を解決するための画期的なアプローチ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-controversy",
+    "word": "controversy",
+    "pos": "名",
+    "meaningJa": "論争",
+    "exampleEn": "The decision caused a heated controversy.",
+    "exampleJa": "その決定は激しい論争を引き起こした。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-incentive",
+    "word": "incentive",
+    "pos": "名",
+    "meaningJa": "動機、報奨",
+    "exampleEn": "Workers need an incentive to save energy.",
+    "exampleJa": "働く人には節電の動機が必要だ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-legislation",
+    "word": "legislation",
+    "pos": "名",
+    "meaningJa": "法律、立法",
+    "exampleEn": "New legislation will protect consumers.",
+    "exampleJa": "新しい法律が消費者を守る。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-hypothesis",
+    "word": "hypothesis",
+    "pos": "名",
+    "meaningJa": "仮説",
+    "exampleEn": "The results support our hypothesis.",
+    "exampleJa": "結果は私たちの仮説を裏づける。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-drawback",
+    "word": "drawback",
+    "pos": "名",
+    "meaningJa": "欠点",
+    "exampleEn": "The only drawback is the price.",
+    "exampleJa": "唯一の欠点は値段だ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-surveillance",
+    "word": "surveillance",
+    "pos": "名",
+    "meaningJa": "監視",
+    "exampleEn": "The building is under constant surveillance.",
+    "exampleJa": "その建物は常時監視されている。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-immunity",
+    "word": "immunity",
+    "pos": "名",
+    "meaningJa": "免疫",
+    "exampleEn": "Vaccines help the body build immunity.",
+    "exampleJa": "ワクチンは体が免疫をつけるのを助ける。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-scrutiny",
+    "word": "scrutiny",
+    "pos": "名",
+    "meaningJa": "綿密な調査",
+    "exampleEn": "The plan came under close scrutiny.",
+    "exampleJa": "その計画は綿密な調査を受けた。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-revenue",
+    "word": "revenue",
+    "pos": "名",
+    "meaningJa": "収入、歳入",
+    "exampleEn": "Tourism is a major source of revenue.",
+    "exampleJa": "観光は主要な収入源だ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-epidemic",
+    "word": "epidemic",
+    "pos": "名",
+    "meaningJa": "（病気の）流行",
+    "exampleEn": "The epidemic spread across the country.",
+    "exampleJa": "その流行病は国中に広がった。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-deficiency",
+    "word": "deficiency",
+    "pos": "名",
+    "meaningJa": "不足、欠乏",
+    "exampleEn": "Iron deficiency can make you tired.",
+    "exampleJa": "鉄分の不足は疲れの原因になりうる。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-accumulate",
+    "word": "accumulate",
+    "pos": "動",
+    "meaningJa": "蓄積する",
+    "exampleEn": "Snow began to accumulate on the roof.",
+    "exampleJa": "雪が屋根に積もり始めた。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-alleviate",
+    "word": "alleviate",
+    "pos": "動",
+    "meaningJa": "緩和する",
+    "exampleEn": "This medicine will alleviate the pain.",
+    "exampleJa": "この薬は痛みを和らげる。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-allocate",
+    "word": "allocate",
+    "pos": "動",
+    "meaningJa": "割り当てる",
+    "exampleEn": "We must allocate more time to training.",
+    "exampleJa": "訓練にもっと時間を割り当てねばならない。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-collaborate",
+    "word": "collaborate",
+    "pos": "動",
+    "meaningJa": "協力する",
+    "exampleEn": "The two teams will collaborate on the design.",
+    "exampleJa": "2つのチームが設計で協力する。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-deteriorate",
+    "word": "deteriorate",
+    "pos": "動",
+    "meaningJa": "悪化する",
+    "exampleEn": "His health began to deteriorate.",
+    "exampleJa": "彼の健康は悪化し始めた。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-enhance",
+    "word": "enhance",
+    "pos": "動",
+    "meaningJa": "高める",
+    "exampleEn": "Good lighting can enhance a room.",
+    "exampleJa": "よい照明は部屋の魅力を高める。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-exploit",
+    "word": "exploit",
+    "pos": "動",
+    "meaningJa": "利用する、搾取する",
+    "exampleEn": "Some companies exploit their workers.",
+    "exampleJa": "労働者を搾取する会社もある。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-implement",
+    "word": "implement",
+    "pos": "動",
+    "meaningJa": "実行する",
+    "exampleEn": "The city will implement the plan next year.",
+    "exampleJa": "市は来年その計画を実行する。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-undermine",
+    "word": "undermine",
+    "pos": "動",
+    "meaningJa": "徐々に弱める",
+    "exampleEn": "Rumors can undermine public trust.",
+    "exampleJa": "うわさは人々の信頼を損ないうる。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-speculate",
+    "word": "speculate",
+    "pos": "動",
+    "meaningJa": "推測する",
+    "exampleEn": "Critics speculate about the author's intentions.",
+    "exampleJa": "批評家は作者の意図を推測する。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-reinforce",
+    "word": "reinforce",
+    "pos": "動",
+    "meaningJa": "強化する",
+    "exampleEn": "They used steel to reinforce the bridge.",
+    "exampleJa": "彼らは橋を補強するために鋼を使った。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-prohibit",
+    "word": "prohibit",
+    "pos": "動",
+    "meaningJa": "禁止する",
+    "exampleEn": "The rules prohibit taking photos.",
+    "exampleJa": "規則は写真撮影を禁止している。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-retrieve",
+    "word": "retrieve",
+    "pos": "動",
+    "meaningJa": "取り戻す、回収する",
+    "exampleEn": "He managed to retrieve the lost data.",
+    "exampleJa": "彼は失われたデータをなんとか取り戻した。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-suppress",
+    "word": "suppress",
+    "pos": "動",
+    "meaningJa": "抑える、抑圧する",
+    "exampleEn": "She could not suppress a smile.",
+    "exampleJa": "彼女は笑みを抑えられなかった。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-withstand",
+    "word": "withstand",
+    "pos": "動",
+    "meaningJa": "耐える",
+    "exampleEn": "The tower can withstand strong winds.",
+    "exampleJa": "その塔は強風に耐えられる。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-inevitable",
+    "word": "inevitable",
+    "pos": "形",
+    "meaningJa": "避けられない",
+    "exampleEn": "Change is inevitable.",
+    "exampleJa": "変化は避けられない。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-ambiguous",
+    "word": "ambiguous",
+    "pos": "形",
+    "meaningJa": "あいまいな",
+    "exampleEn": "His answer was ambiguous.",
+    "exampleJa": "彼の答えはあいまいだった。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-comprehensive",
+    "word": "comprehensive",
+    "pos": "形",
+    "meaningJa": "包括的な",
+    "exampleEn": "The book is a comprehensive guide to birds.",
+    "exampleJa": "その本は鳥の包括的な案内書だ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-conventional",
+    "word": "conventional",
+    "pos": "形",
+    "meaningJa": "従来の、慣習的な",
+    "exampleEn": "It is cheaper than conventional methods.",
+    "exampleJa": "それは従来の方法より安い。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-obsolete",
+    "word": "obsolete",
+    "pos": "形",
+    "meaningJa": "時代遅れの",
+    "exampleEn": "That machine is now obsolete.",
+    "exampleJa": "その機械は今や時代遅れだ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-prominent",
+    "word": "prominent",
+    "pos": "形",
+    "meaningJa": "著名な、目立つ",
+    "exampleEn": "She is a prominent scientist.",
+    "exampleJa": "彼女は著名な科学者だ。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-skeptical",
+    "word": "skeptical",
+    "pos": "形",
+    "meaningJa": "懐疑的な",
+    "exampleEn": "Many people were skeptical of the claim.",
+    "exampleJa": "多くの人がその主張に懐疑的だった。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-vulnerable",
+    "word": "vulnerable",
+    "pos": "形",
+    "meaningJa": "傷つきやすい、脆弱な",
+    "exampleEn": "Young birds are vulnerable to attack.",
+    "exampleJa": "ひな鳥は攻撃に弱い。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-substantial",
+    "word": "substantial",
+    "pos": "形",
+    "meaningJa": "かなりの、相当な",
+    "exampleEn": "They made a substantial profit.",
+    "exampleJa": "彼らはかなりの利益を上げた。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-reckless",
+    "word": "reckless",
+    "pos": "形",
+    "meaningJa": "無謀な",
+    "exampleEn": "He was fined for reckless driving.",
+    "exampleJa": "彼は無謀運転で罰金を科された。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-simultaneously",
+    "word": "simultaneously",
+    "pos": "副",
+    "meaningJa": "同時に",
+    "exampleEn": "The two bells rang simultaneously.",
+    "exampleJa": "2つの鐘が同時に鳴った。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-deliberately",
+    "word": "deliberately",
+    "pos": "副",
+    "meaningJa": "故意に、わざと",
+    "exampleEn": "He deliberately ignored my question.",
+    "exampleJa": "彼はわざと私の質問を無視した。",
+    "level": "pre1"
+  },
+  {
+    "id": "pre1-subsequently",
+    "word": "subsequently",
+    "pos": "副",
+    "meaningJa": "その後",
+    "exampleEn": "She was subsequently promoted.",
+    "exampleJa": "彼女はその後昇進した。",
+    "level": "pre1"
+  }
+]

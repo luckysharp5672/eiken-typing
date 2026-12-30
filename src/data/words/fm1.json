@@ -1,0 +1,302 @@
+[
+  {
+    "id": "fm1-H2",
+    "word": "H2",
+    "pos": "単体",
+    "meaningJa": "水素",
+    "exampleEn": "",
+    "exampleJa": "最も軽い気体。燃えると水になる",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-O2",
+    "word": "O2",
+    "pos": "単体",
+    "meaningJa": "酸素",
+    "exampleEn": "",
+    "exampleJa": "ものを燃やすはたらきがある気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-N2",
+    "word": "N2",
+    "pos": "単体",
+    "meaningJa": "窒素",
+    "exampleEn": "",
+    "exampleJa": "空気に最も多く含まれる気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-Cl2",
+    "word": "Cl2",
+    "pos": "単体",
+    "meaningJa": "塩素",
+    "exampleEn": "",
+    "exampleJa": "黄緑色で刺激臭のある気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-H2O",
+    "word": "H2O",
+    "pos": "化合物",
+    "meaningJa": "水",
+    "exampleEn": "",
+    "exampleJa": "水素と酸素の化合物",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CO2",
+    "word": "CO2",
+    "pos": "化合物",
+    "meaningJa": "二酸化炭素",
+    "exampleEn": "",
+    "exampleJa": "石灰水を白くにごらせる気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CO",
+    "word": "CO",
+    "pos": "化合物",
+    "meaningJa": "一酸化炭素",
+    "exampleEn": "",
+    "exampleJa": "不完全燃焼でできる有毒な気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-NH3",
+    "word": "NH3",
+    "pos": "化合物",
+    "meaningJa": "アンモニア",
+    "exampleEn": "",
+    "exampleJa": "刺激臭があり水によくとける気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CH4",
+    "word": "CH4",
+    "pos": "化合物",
+    "meaningJa": "メタン",
+    "exampleEn": "",
+    "exampleJa": "都市ガスの主成分",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-SO2",
+    "word": "SO2",
+    "pos": "化合物",
+    "meaningJa": "二酸化硫黄",
+    "exampleEn": "",
+    "exampleJa": "硫黄が燃えるとできる刺激臭の気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-HCl",
+    "word": "HCl",
+    "pos": "化合物",
+    "meaningJa": "塩化水素",
+    "exampleEn": "",
+    "exampleJa": "水にとかすと塩酸になる",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-H2S",
+    "word": "H2S",
+    "pos": "化合物",
+    "meaningJa": "硫化水素",
+    "exampleEn": "",
+    "exampleJa": "くさった卵のようなにおいの気体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-NaCl",
+    "word": "NaCl",
+    "pos": "化合物",
+    "meaningJa": "塩化ナトリウム",
+    "exampleEn": "",
+    "exampleJa": "食塩の主成分",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-NaOH",
+    "word": "NaOH",
+    "pos": "化合物",
+    "meaningJa": "水酸化ナトリウム",
+    "exampleEn": "",
+    "exampleJa": "水にとけて強いアルカリ性を示す",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-NaHCO3",
+    "word": "NaHCO3",
+    "pos": "化合物",
+    "meaningJa": "炭酸水素ナトリウム",
+    "exampleEn": "",
+    "exampleJa": "重曹。加熱すると二酸化炭素が出る",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-Na2CO3",
+    "word": "Na2CO3",
+    "pos": "化合物",
+    "meaningJa": "炭酸ナトリウム",
+    "exampleEn": "",
+    "exampleJa": "重曹を加熱したあとに残る白い固体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CaCO3",
+    "word": "CaCO3",
+    "pos": "化合物",
+    "meaningJa": "炭酸カルシウム",
+    "exampleEn": "",
+    "exampleJa": "石灰石や貝がらの主成分",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-Ca(OH)2",
+    "word": "Ca(OH)2",
+    "pos": "化合物",
+    "meaningJa": "水酸化カルシウム",
+    "exampleEn": "",
+    "exampleJa": "水溶液が石灰水",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CaCl2",
+    "word": "CaCl2",
+    "pos": "化合物",
+    "meaningJa": "塩化カルシウム",
+    "exampleEn": "",
+    "exampleJa": "乾燥剤や道路の凍結防止剤",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-Ba(OH)2",
+    "word": "Ba(OH)2",
+    "pos": "化合物",
+    "meaningJa": "水酸化バリウム",
+    "exampleEn": "",
+    "exampleJa": "硫酸と反応して白い沈殿ができる",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-BaSO4",
+    "word": "BaSO4",
+    "pos": "化合物",
+    "meaningJa": "硫酸バリウム",
+    "exampleEn": "",
+    "exampleJa": "水にとけない。胃の検査で飲む",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-H2SO4",
+    "word": "H2SO4",
+    "pos": "化合物",
+    "meaningJa": "硫酸",
+    "exampleEn": "",
+    "exampleJa": "鉛蓄電池に使う強い酸",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-HNO3",
+    "word": "HNO3",
+    "pos": "化合物",
+    "meaningJa": "硝酸",
+    "exampleEn": "",
+    "exampleJa": "火薬や肥料の原料になる強い酸",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CuO",
+    "word": "CuO",
+    "pos": "化合物",
+    "meaningJa": "酸化銅(II)",
+    "exampleEn": "",
+    "exampleJa": "銅を加熱するとできる黒い固体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CuCl2",
+    "word": "CuCl2",
+    "pos": "化合物",
+    "meaningJa": "塩化銅(II)",
+    "exampleEn": "",
+    "exampleJa": "水溶液は青色で電気分解の実験に使う",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-CuSO4",
+    "word": "CuSO4",
+    "pos": "化合物",
+    "meaningJa": "硫酸銅(II)",
+    "exampleEn": "",
+    "exampleJa": "水溶液は青色で結晶づくりに使う",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-MgO",
+    "word": "MgO",
+    "pos": "化合物",
+    "meaningJa": "酸化マグネシウム",
+    "exampleEn": "",
+    "exampleJa": "マグネシウムが燃えてできる白い固体",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-Ag2O",
+    "word": "Ag2O",
+    "pos": "化合物",
+    "meaningJa": "酸化銀",
+    "exampleEn": "",
+    "exampleJa": "加熱すると銀と酸素に分かれる",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-FeS",
+    "word": "FeS",
+    "pos": "化合物",
+    "meaningJa": "硫化鉄(II)",
+    "exampleEn": "",
+    "exampleJa": "鉄と硫黄を混ぜて加熱するとできる",
+    "level": "fm1",
+    "caseSensitive": true
+  },
+  {
+    "id": "fm1-ZnSO4",
+    "word": "ZnSO4",
+    "pos": "化合物",
+    "meaningJa": "硫酸亜鉛",
+    "exampleEn": "",
+    "exampleJa": "ダニエル電池の負極側の水溶液",
+    "level": "fm1",
+    "caseSensitive": true
+  }
+]
