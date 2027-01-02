@@ -40,7 +40,7 @@ function reviewCount(): number {
 function renderMenu(): void {
   const weak = reviewCount();
   const sj = subject();
-  $('titleSubject').textContent = sj.title;
+
   $('tagline').textContent = sj.tagline;
   $('subjects').replaceChildren(
     ...Object.values(SUBJECTS).map((s) => {

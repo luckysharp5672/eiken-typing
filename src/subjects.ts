@@ -4,7 +4,6 @@ import type { ChemCourse, EikenLevel, GameSettings, Level, PhraseCourse, PlaceCo
 export interface SubjectConfig {
   id: Subject;
   tab: string;
-  title: string;
   tagline: string;
   /** 出題するものの呼び名（「苦手な○○」） */
   noun: string;
@@ -22,7 +21,6 @@ export const SUBJECTS: Record<Subject, SubjectConfig> = {
   english: {
     id: 'english',
     tab: '英単語',
-    title: 'EIKEN',
     tagline: '日本語を見て、答えが出る前に打ち切れ',
     noun: '単語',
     unit: '語',
@@ -42,7 +40,6 @@ export const SUBJECTS: Record<Subject, SubjectConfig> = {
   chemistry: {
     id: 'chemistry',
     tab: '化学',
-    title: 'CHEMICAL',
     tagline: '名前を見て、記号が出る前に打ち切れ',
     noun: '記号',
     unit: '問',
@@ -60,7 +57,6 @@ export const SUBJECTS: Record<Subject, SubjectConfig> = {
   phrase: {
     id: 'phrase',
     tab: '四字熟語・ことわざ',
-    title: 'KOTOBA',
     tagline: '意味を読んで、答えが出る前に打ち切れ',
     noun: '言葉',
     unit: '問',
@@ -77,7 +73,6 @@ export const SUBJECTS: Record<Subject, SubjectConfig> = {
   place: {
     id: 'place',
     tab: '地名',
-    title: 'ATLAS',
     tagline: '説明を読んで、答えが出る前に地名を打ち切れ',
     noun: '地名',
     unit: '問',
